@@ -44,6 +44,7 @@
     box-sizing: border-box;
     max-height: 95vh;
     overflow-y: auto;
+    border-radius: 0 0 40px 40px;
 }
 
 .header-container.menu-open {
@@ -113,6 +114,16 @@
 
 .header-cont {
     margin: 20px 0;
+}
+
+.header-cont a {
+    color: #0174DE;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.header-cont a:hover {
+    color: #011ede;
 }
 
 .header-networks {
