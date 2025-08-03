@@ -1,0 +1,53 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 9999;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 50px 0;
+    background: #FFFFFF;
+}
+
+.header-logo a img {
+    width: 60px;
+    height: 61px;
+    cursor: pointer;
+}
+
+.burger {
+    margin-left: 84px;
+    cursor: pointer;
+}
+
+.header-action a {
+    cursor: unset;
+}
+
+.header-action-none {
+    display: none;
+}
+
+.header-action:hover ellipse, .btn-svg:hover ellipse {
+    fill: #011ede;
+}
+
+.header-action a svg ellipse, .header-action a svg path {
+    cursor: pointer;
+}
+

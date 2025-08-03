@@ -1,0 +1,491 @@
+@font-face {
+    font-family: 'MYRIADPRO-BOLDCOND';
+    src: url("../assets/fonts/MYRIADPRO-BOLDCOND.OTF");
+}
+
+@font-face {
+    font-family: 'MYRIADPRO-BOLDCONDIT';
+    src: url("../assets/fonts/MYRIADPRO-BOLDCONDIT.OTF");
+}
+
+@font-face {
+    font-family: 'MYRIADPRO-COND';
+    src: url("../assets/fonts/MYRIADPRO-COND.OTF");
+}
+
+@font-face {
+    font-family: 'Inter-SemiBold';
+    src: url("../assets/fonts/Inter-SemiBold.otf");
+}
+
+@font-face {
+    font-family: 'Inter-Regular';
+    src: url("../assets/fonts/Inter-Regular.otf");
+}
+
+/*бургер*/
+.header-menu {
+    max-width: 1440px;
+    display: none;
+    position: fixed;
+    width: 100%;
+    margin: 0 auto;
+    top: 85px;
+    z-index: 999;
+    padding: 59px 50px 71px;
+    box-sizing: border-box;
+}
+
+.header-menu.open {
+    display: flex;
+    justify-content: space-between;
+    margin-left: -50px;
+    background: #F5F5F5;
+    box-sizing: border-box;
+    max-height: 95vh;
+    overflow-y: auto;
+}
+
+.header-container.menu-open {
+    background: #F5F5F5;
+}
+
+.burger.active .burger-lines {
+    display: none;
+}
+
+.burger.active .burger-x {
+    display: block;
+}
+
+.burger .burger-x {
+    display: none;
+}
+
+.menus {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu.menu-one {
+    margin-right: 206px;
+}
+
+.menu a {
+    font-family: 'MYRIADPRO-BOLDCOND', sans-serif;
+    font-size: 55px;
+    line-height: 95.5%;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: #0174DE;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.menu a:last-child {
+    margin-bottom: 0;
+}
+
+.menu a:hover {
+    color: #011ede;
+}
+
+.burger {
+    display: block;
+}
+
+.header-line {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.header-contacts {
+    font-family: 'MYRIADPRO-COND', sans-serif;
+    font-size: 30px;
+    line-height: 90%;
+    text-align: right;
+    letter-spacing: -0.02em;
+    color: #0174DE;
+}
+
+.header-cont {
+    margin: 20px 0;
+}
+
+.header-networks {
+    text-align: right;
+}
+
+.header-networks a {
+    text-decoration: none;
+}
+
+.header-networks a:nth-child(2) {
+    margin: 0 20px;
+}
+
+.header-networks a:hover path {
+    fill: #011ede;
+}
+
+.modal-form {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    margin: 0 auto;
+    max-width: 1440px;
+    box-sizing: border-box;
+}
+
+/*Форма отправки*/
+.form-container {
+    margin: 0 auto;
+    max-width: 1440px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    position: relative;
+    padding: 90px 50px 10px;
+    width: 100%;
+}
+
+.form-block {
+    display: flex;
+    justify-content: space-between;
+    background: #F5F5F5;
+    border-radius: 30px;
+    padding: 63px 50px 74px;
+    box-sizing: border-box;
+    max-height: 95vh;
+    overflow-y: auto;
+}
+
+.form-svg {
+    position: absolute;
+    top: 50px;
+    left: calc(50% - 30px);
+    cursor: pointer;
+}
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.form-title {
+    font-family: 'MYRIADPRO-COND', sans-serif;
+    font-size: 55px;
+    line-height: 95.5%;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: #34334A;
+    max-width: 402px;
+    margin-bottom: 8px;
+}
+
+.form-title span {
+    font-family: 'MYRIADPRO-BOLDCOND', sans-serif;
+}
+
+.form-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+}
+
+.form-mail span {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+}
+
+.form-mail {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 30px;
+    line-height: 95.5%;
+    letter-spacing: -0.03em;
+    color: #0174DE;
+    margin-bottom: 40px;
+}
+
+.form-contact {
+    display: flex;
+}
+
+.form-phone span {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+}
+
+.form-phone {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 30px;
+    line-height: 95.5%;
+    letter-spacing: -0.03em;
+    color: #0174DE;
+    margin-right: 40px;
+}
+
+.form-time span {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+}
+
+.form-time {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 30px;
+    line-height: 95.5%;
+    letter-spacing: -0.03em;
+    color: #0174DE;
+}
+
+.fm {
+    margin-top: 8px;
+}
+
+#registrationForm {
+    max-width: 547px;
+}
+
+.form-group label {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 30px;
+    line-height: 95.5%;
+    letter-spacing: -0.03em;
+    color: #0174DE;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.select-container {
+    position: relative;
+    width: 100%;
+}
+
+.custom-select {
+    position: relative;
+}
+
+.custom-select select {
+    appearance: none;
+}
+
+.custom-arrow {
+    position: absolute;
+    right: 25px;
+    top: 56px;
+    bottom: 0;
+    margin: auto;
+}
+
+textarea {
+    height: 90px;
+    resize: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+input, select {
+    height: 59px;
+}
+
+input, select, textarea {
+    padding: 20px;
+    width: 100%;
+    background: #FFFFFF;
+    border-radius: 10px;
+    margin-top: 8px;
+    font-family: 'Inter-Regular', sans-serif;
+    border: 1px solid #FFFFFF;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+    cursor: pointer;
+    outline: none;
+    box-sizing: border-box;
+}
+
+input.invalid,
+select.invalid {
+    border-color: red;
+}
+
+.error-message {
+    color: red;
+    margin-top: 5px;
+    font-size: 12px;
+    display: none;
+}
+
+.phone-field,
+.email-field {
+    display: none;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #0174DE;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    flex-direction: column;
+    width: 500px;
+    box-sizing: border-box;
+}
+
+.close-btn {
+    margin-top: 10px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    border-radius: 30px;
+    color: #0174DE;
+    padding: 10px 20px;
+    border: 1px solid #F5F5F5;
+    background: #F5F5F5;
+    cursor: pointer;
+    max-width: 100px;
+}
+
+.phone-field, .email-field {
+    display: none;
+}
+
+.form-action {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.btn {
+    background: transparent;
+}
+
+.form-action .btn {
+    text-decoration: none;
+    margin-right: 33px;
+    border: none;
+    padding: 0;
+}
+
+.btn-svg ellipse, .btn-svg path {
+    cursor: pointer;
+}
+
+.form-privacy {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 11px;
+    line-height: 130%;
+    color: #6C6B79;
+    max-width: 246px;
+}
+
+.form-privacy u {
+    cursor: pointer;
+}
+
+/*Кнопка "Наверх"*/
+.scroll-to-top {
+    position: fixed;
+    bottom: 140px;
+    right: 90px;
+    height: 80px;
+    width: 80px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.scroll-to-top.show {
+    opacity: 1;
+    display: block;
+}
+
+/*loader*/
+.lds-facebook,
+.lds-facebook div {
+    box-sizing: border-box;
+}
+
+.lds-facebook {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+
+.lds-facebook-wrap {
+    display: none;
+    position: fixed;
+    color: #0174DE;
+    background: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 9999;
+}
+
+.lds-facebook div {
+    display: inline-block;
+    position: absolute;
+    left: 8px;
+    width: 16px;
+    background: currentColor;
+    animation: lds-facebook 1.2s cubic-bezier(0, 0.5, 0.5, 1) infinite;
+}
+
+.lds-facebook div:nth-child(1) {
+    left: 8px;
+    animation-delay: -0.24s;
+}
+
+.lds-facebook div:nth-child(2) {
+    left: 32px;
+    animation-delay: -0.12s;
+}
+
+.lds-facebook div:nth-child(3) {
+    left: 56px;
+    animation-delay: 0s;
+}
+
+@keyframes lds-facebook {
+    0% {
+        top: 8px;
+        height: 64px;
+    }
+    50%, 100% {
+        top: 24px;
+        height: 32px;
+    }
+}
+

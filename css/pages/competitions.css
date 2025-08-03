@@ -1,0 +1,264 @@
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background: #F5F5F5;
+}
+
+.competitions {
+    overflow-x: hidden;
+}
+
+.competitions-container {
+    padding: 178px 50px 80px;
+    background: #FFFFFF;
+    border-radius: 0 0 40px 40px;
+    margin: 0 auto;
+    max-width: 1440px;
+    box-sizing: border-box;
+}
+
+.competitions-title {
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.competitions-title h2 {
+    font-family: 'MYRIADPRO-BOLDCONDIT', sans-serif;
+    font-size: 120px;
+    line-height: 85%;
+    text-transform: uppercase;
+    text-align: left;
+    color: #34334A;
+    margin: 0;
+}
+
+.competitions-title span {
+    color: #D9D9D9;
+}
+
+.competitions-title img {
+    width: 76px;
+    height: 60px;
+    margin-bottom: 11px;
+    margin-left: 65px;
+}
+
+.competitions-description {
+    position: relative;
+}
+
+.competitions-descriptions {
+    font-family: 'MYRIADPRO-COND', sans-serif;
+    font-size: 24px;
+    line-height: 110%;
+    text-transform: uppercase;
+    color: #6C6B79;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.competitions-description-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 476px;
+}
+
+.competitions-description-title {
+    font-family: 'MYRIADPRO-BOLDCOND', sans-serif;
+    font-size: 55px;
+    line-height: 95.5%;
+    text-transform: uppercase;
+    color: #0174DE;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.competitions-description-title span {
+    font-family: 'MYRIADPRO-COND', sans-serif;
+    margin-left: -100px;
+}
+
+.competitions-description-title p {
+
+    margin: 0 0 0 -80px;
+}
+
+.competitions-description-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+    max-width: 411px;
+    margin-left: 423px;
+}
+
+.competitions-image1 img {
+    width: 207px;
+    height: 220px;
+    position: absolute;
+    top: 55px;
+    left: 100px;
+    border-radius: 20px;
+}
+
+.competitions-image2 img {
+    width: 207px;
+    height: 220px;
+    position: absolute;
+    top: 136px;
+    right: 0;
+    border-radius: 20px;
+}
+
+.competitions-image3 img {
+    width: 433px;
+    height: 240px;
+    position: absolute;
+    top: 355px;
+    left: 0;
+    border-radius: 20px;
+}
+
+.competitions-image4 img {
+    width: 660px;
+    height: 320px;
+    position: absolute;
+    top: 430px;
+    right: 0;
+    border-radius: 20px;
+}
+
+.competitions-why-title {
+    font-family: 'MYRIADPRO-BOLDCOND', sans-serif;
+    font-size: 55px;
+    line-height: 95.5%;
+    text-transform: uppercase;
+    color: #0174DE;
+    margin-bottom: 40px;
+}
+
+.competitions-why-title span {
+    font-family: 'MYRIADPRO-COND', sans-serif;
+}
+
+.competitions-achievements {
+    margin-top: 10px;
+}
+
+.competitions-achievements-container {
+    padding: 80px 50px;
+    background: #FFFFFF;
+    border-radius: 40px;
+    margin: 0 auto;
+    max-width: 1440px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.competitions-achievements-title {
+    margin-bottom: 80px;
+    display: inline-flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.competitions-achievements-title h2 {
+    font-family: 'MYRIADPRO-BOLDCONDIT', sans-serif;
+    font-size: 120px;
+    line-height: 85%;
+    text-transform: uppercase;
+    text-align: left;
+    color: #34334A;
+    margin: 0;
+}
+
+.competitions-achievements-title span {
+    color: #D9D9D9;
+}
+
+.competitions-achievements-title img {
+    width: 76px;
+    height: 60px;
+    margin-bottom: 11px;
+    margin-left: 55px;
+}
+
+.competitions-achievements-blocks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.competitions-achievements-block {
+    display: flex;
+    justify-content: space-between;
+    background: #F5F5F5;
+    border-radius: 20px;
+}
+
+.competitions-achievements-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 40px;
+}
+
+.competitions-achievements-name {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.competitions-achievements-place {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #34334A;
+    margin: 5px 0;
+}
+
+.competitions-achievements-tournament {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #6C6B79;
+    max-width: 260px;
+    text-align: left;
+}
+
+.competitions-achievements-family {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 130%;
+    color: #0174DE;
+    max-width: 221px;
+    text-align: left;
+}
+
+.competitions-achievements-family p {
+    margin: 0;
+}
+
+.competitions-achievements-family .family {
+    margin: 5px 0;
+}
+
+.competitions-achievements-family .family1 {
+    margin-top: 5px;
+}
+
+.competitions-achievements-image img {
+    width: 280px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
