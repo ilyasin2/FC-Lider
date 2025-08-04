@@ -163,8 +163,9 @@
     box-sizing: border-box;
     background: #FFFFFF;
     position: relative;
-    padding: 90px 50px 10px;
+    padding: 90px 50px 50px;
     width: 100%;
+    border-radius: 0 0 40px 40px;
 }
 
 .form-block {
@@ -174,7 +175,7 @@
     border-radius: 30px;
     padding: 63px 50px 74px;
     box-sizing: border-box;
-    max-height: 95vh;
+    max-height: calc(100vh - 140px);
     overflow-y: auto;
 }
 
@@ -500,3 +501,268 @@ select.invalid {
     }
 }
 
+/*!*Adaptive*!*/
+
+/*!*1025-1440*!*/
+/*@media screen and (max-width: 1440px) {*/
+/*    .menu.menu-one {*/
+/*        margin-right: 106px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 1250px) {*/
+/*    .scroll-to-top {*/
+/*        bottom: -20px;*/
+/*        right: 30px;*/
+/*    }*/
+
+/*    .scroll-to-top svg {*/
+/*        height: 50px;*/
+/*        width: 50px;*/
+/*    }*/
+/*}*/
+
+/*!*1024-1199*!*/
+/*@media screen and (max-width: 1199px) {*/
+/*    .header-menu {*/
+/*        padding: 59px 20px 60px;*/
+/*    }*/
+
+/*    .menu a {*/
+/*        font-size: 45px;*/
+/*    }*/
+
+/*    .form-contact {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .form-time {*/
+/*        margin-top: 40px;*/
+/*    }*/
+
+/*}*/
+
+/*!*768-1023*!*/
+/*@media screen and (max-width: 1023px) {*/
+/*    #registrationForm {*/
+/*        max-width: 648px;*/
+/*    }*/
+
+/*    .form-contacts {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .form-block {*/
+/*        flex-direction: column;*/
+/*        padding: 60px 40px;*/
+/*    }*/
+
+/*    .form-title {*/
+/*        max-width: 645px;*/
+/*        font-size: 45px;*/
+/*    }*/
+
+/*    .form-text {*/
+/*        margin-bottom: 60px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 960px) {*/
+/*    .menus {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .menu a, .menu.menu-one {*/
+/*        margin-bottom: 16px;*/
+/*    }*/
+/*}*/
+
+/*!*580-767*!*/
+/*@media screen and (max-width: 767px) {*/
+/*    .header-menu.open {*/
+/*        margin-left: -20px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 700px) {*/
+/*    .popup {*/
+/*        width: 400px;*/
+/*    }*/
+
+/*    .white-popup {*/
+/*        height: auto!important;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 610px) {*/
+/*    .header-menu.open {*/
+/*        align-content: space-between;*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .header-line {*/
+/*        display: flex;*/
+/*        flex-direction: row;*/
+/*        justify-content: space-between;*/
+/*        align-items: flex-end;*/
+/*    }*/
+
+/*    .header-contacts {*/
+/*        text-align: left;*/
+/*        margin-top: 20px;*/
+/*    }*/
+
+/*    .popup.active {*/
+/*        padding: 10px;*/
+/*        height: 200px;*/
+/*        width: 350px;*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        justify-content: center;*/
+/*        box-sizing: border-box;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .close-btn {*/
+/*        border-radius: 16px;*/
+/*    }*/
+/*}*/
+
+/*!*480-579*!*/
+/*@media screen and (max-width: 579px) {*/
+/*    .header-menu {*/
+/*        top: 70px;*/
+/*    }*/
+
+/*    .header-menu.open {*/
+/*        border-radius: 0 0 20px 20px;*/
+/*    }*/
+
+/*    .header-action {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .header-action-none {*/
+/*        display: flex;*/
+/*        margin-top: 40px;*/
+/*    }*/
+
+/*    .header-logo a img {*/
+/*        width: 48px;*/
+/*        height: 49px;*/
+/*    }*/
+
+/*    .burger-lines {*/
+/*        width: 64px;*/
+/*        height: 8px;*/
+/*    }*/
+
+/*    .burger-x, .form-svg svg {*/
+/*        width: 59px;*/
+/*        height: 10px;*/
+/*    }*/
+
+/*    .white-popup {*/
+/*        border-radius: 10px;*/
+/*    }*/
+
+/*    .form-container {*/
+/*        padding: 80px 0 0 0;*/
+/*        background: #F5F5F5;*/
+/*    }*/
+
+/*    .form-block {*/
+/*        border-radius: 0;*/
+/*        padding-top: 0;*/
+/*        max-height: 95vh;*/
+/*        overflow-y: auto;*/
+/*    }*/
+
+/*    .form-title {*/
+/*        margin-top: 40px;*/
+/*    }*/
+
+/*    .scroll-to-top {*/
+/*        right: -10px;*/
+/*    }*/
+/*}*/
+
+/*!*375-479*!*/
+/*@media screen and (max-width: 479px) {*/
+/*    .header-menu {*/
+/*        padding: 40px 16px;*/
+/*    }*/
+
+/*    .menu a {*/
+/*        font-size: 30px;*/
+/*    }*/
+
+/*    .header-contacts {*/
+/*        font-size: 22px;*/
+/*    }*/
+
+/*    .header-networks a:nth-child(2) {*/
+/*        margin: 0 8px;*/
+/*    }*/
+
+/*    .form-title {*/
+/*        font-size: 30px;*/
+/*        max-width: 215px;*/
+/*    }*/
+
+/*    .form-text {*/
+/*        font-size: 12px;*/
+/*        max-width: 215px;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .form-group label {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .form-action {*/
+/*        flex-direction: column;*/
+/*        text-align: center;*/
+/*        margin-top: 18px;*/
+/*    }*/
+
+/*    .form-action .btn {*/
+/*        order: 2;*/
+/*        margin: 11px 0 0;*/
+/*    }*/
+
+/*    .form-privacy {*/
+/*        order: 1;*/
+/*    }*/
+
+/*    .custom-arrow {*/
+/*        top: 47px;*/
+/*    }*/
+
+/*    input, select, textarea {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .popup {*/
+/*        width: 360px;*/
+/*    }*/
+/*}*/
+
+/*!*320-374*!*/
+/*@media screen and (max-width: 374px) {*/
+/*    .scroll-to-top {*/
+/*        right: -20px;*/
+/*    }*/
+
+/*    .popup.active {*/
+/*        width: 300px;*/
+/*    }*/
+
+/*    .close-btn {*/
+/*        padding: 15px;*/
+/*    }*/
+
+/*    .popup {*/
+/*        width: 290px;*/
+/*    }*/
+/*}*/

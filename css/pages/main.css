@@ -1738,3 +1738,2051 @@ p.coat {
     pointer-events: auto;
 }
 
+
+/*!*Adaptive*!*/
+
+/*!*1025-1440*!*/
+/*@media screen and (max-width: 1440px) {*/
+/*    .content {*/
+/*        padding: 143px 20px 146px;*/
+/*    }*/
+
+/*    .content-title h1 {*/
+/*        font-size: 160px;*/
+/*    }*/
+
+/*    .reasons-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 210px;*/
+/*    }*/
+
+/*    .content-title img {*/
+/*        margin-bottom: 4px;*/
+/*        margin-left: 260px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 380px;*/
+/*    }*/
+
+/*    .reasons-title h2 {*/
+/*        font-size: 100px;*/
+/*    }*/
+
+/*    .advantages-container {*/
+/*        height: 1205px;*/
+/*    }*/
+
+/*    .advantages-blocks {*/
+/*        justify-content: center;*/
+/*    }*/
+
+/*    .advantages-block-white {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .advantages-block-blue {*/
+/*        display: flex;*/
+/*    }*/
+
+/*    .advantages-block:nth-child(1) {*/
+/*        transform: translateX(-46%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(2) {*/
+/*        transform: translateX(50%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(3) {*/
+/*        transform: translateY(95%) translateX(-46%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(4) {*/
+/*        transform: translateY(95%) translateX(50%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(5) {*/
+/*        transform: translateY(180%) translateX(0%);*/
+/*    }*/
+
+/*    .format-container {*/
+/*        padding: 80px 0 80px 50px;*/
+/*        overflow-x: hidden;*/
+/*    }*/
+
+/*    .format-blocks {*/
+/*        margin-top: 128px;*/
+/*        padding: 0 0 75px 0;*/
+/*        display: flex;*/
+/*    }*/
+
+/*    .format-block:hover {*/
+/*        box-shadow: none;*/
+/*        transform: none;*/
+/*    }*/
+
+/*    .format-block {*/
+/*        flex-direction: column;*/
+/*        max-width: 482px;*/
+/*        height: 618px;*/
+/*        border-right: 20px;*/
+/*        margin: 0;*/
+/*    }*/
+
+/*    .format-block-image {*/
+/*        visibility: visible;*/
+/*        position: static;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .format-block-image img {*/
+/*        width: 402px;*/
+/*        height: 280px;*/
+/*        object-fit: cover;*/
+/*        transition: none;*/
+/*    }*/
+
+/*    .format-block-title {*/
+/*        border: none;*/
+/*        max-width: 412px;*/
+/*        padding: 0;*/
+/*        font-size: 45px;*/
+/*        margin-top: 20px;*/
+/*        line-height: 95.5%;*/
+/*        letter-spacing: -0.03em;*/
+/*    }*/
+
+/*    .format-block-text {*/
+/*        max-width: 412px;*/
+/*        margin: 16px 0 0;*/
+/*    }*/
+
+/*    .format-blocks .slick-slide {*/
+/*        margin: 20px 10px 0;*/
+/*        box-sizing: border-box;*/
+/*        width: 482px;*/
+/*        height: 618px;*/
+/*    }*/
+
+/*    .format-blocks .slick-list.draggable {*/
+/*        max-width: 1400px;*/
+/*    }*/
+
+/*    .format-blocks .slick-prev:before {*/
+/*        content: url("/img/pages/main/slickprev.png");*/
+/*    }*/
+
+/*    .format-blocks .slick-next:before {*/
+/*        content: url("/img/pages/main/slicknext.png");*/
+/*    }*/
+
+/*    .format-blocks .slick-prev {*/
+/*        left: calc(100% - 140px);*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 75px);*/
+/*    }*/
+
+/*    .format-blocks .slick-prev, .format-blocks .slick-next {*/
+/*        top: -5%;*/
+/*    }*/
+
+/*    .director-biography-block:hover {*/
+/*        transform: none;*/
+/*    }*/
+
+/*    .director-coach {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        align-items: center;*/
+/*    }*/
+
+/*    .director-image {*/
+/*        text-align: center;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 1100px;*/
+/*    }*/
+
+/*    .director-biography {*/
+/*        flex-wrap: wrap;*/
+/*        align-items: center;*/
+/*        justify-content: space-between;*/
+/*        max-width: 728px;*/
+/*        margin-top: 30px;*/
+/*    }*/
+
+/*    .director-biography-block {*/
+/*        width: 359px;*/
+/*        height: 282px;*/
+/*        margin: 10px 0 0;*/
+/*    }*/
+
+/*    .training-container {*/
+/*        padding-right: 0;*/
+/*    }*/
+
+/*    .training-block:nth-child(2) {*/
+/*        margin: 0;*/
+/*    }*/
+
+/*    .training-block:nth-child(3) {*/
+/*        margin-top: 20px;*/
+/*    }*/
+
+/*    .training-block {*/
+/*        margin-right: 20px;*/
+/*    }*/
+
+/*    .training-box {*/
+/*        flex-wrap: wrap;*/
+/*        justify-content: center;*/
+/*    }*/
+
+/*    .training-title h2 {*/
+/*        font-size: 90px;*/
+/*    }*/
+
+/*    .training-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 0;*/
+/*    }*/
+
+/*    .contacts-add {*/
+/*        flex-direction: column;*/
+/*        justify-content: center;*/
+/*    }*/
+
+/*    .contacts-addresses {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .contacts-addresses, #map {*/
+/*        max-width: 728px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 1349px) {*/
+/*    .stages-block-number {*/
+/*        margin-right: 400px;*/
+/*    }*/
+
+/*    .record-container {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .record-image img {*/
+/*        max-width: none;*/
+/*    }*/
+
+/*    .accordion-title {*/
+/*        max-width: 600px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 1250px) {*/
+/*    .main-blocks, .about-main-blocks {*/
+/*        grid-template-columns: 1fr;*/
+/*        justify-items: end;*/
+/*    }*/
+
+/*    .main-block-text br {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .main-block-text, .about-main-block-text {*/
+/*        max-width: 714px;*/
+/*    }*/
+
+/*    .main-block-heading {*/
+/*        order: 1;*/
+/*        max-width: 620px;*/
+/*    }*/
+
+/*    .main-block, .about-main-block {*/
+/*        order: 2;*/
+/*    }*/
+
+/*    .reasons-blocks {*/
+/*        display: block;*/
+/*    }*/
+
+/*    .reasons-block-heading {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .reasons-block {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        margin-bottom: 16px;*/
+/*        max-width: 794px;*/
+/*    }*/
+
+/*    .reasons-block:last-child {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .partners-container {*/
+/*        flex-direction: column;*/
+/*        padding: 110px 100px;*/
+/*    }*/
+
+/*    .partners-title {*/
+/*        margin-bottom: 60px;*/
+/*    }*/
+
+/*    .stages-block-number {*/
+/*        margin-right: 390px;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 975px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-next, .reviews-info .slick-next {*/
+/*        right: calc(10% - 60px);*/
+/*    }*/
+
+/*    .coaches-slick .slick-prev, .reviews-info .slick-prev {*/
+/*        left: calc(100% - 150px);*/
+/*    }*/
+/*}*/
+
+/*!*1024-1199*!*/
+/*@media screen and (max-width: 1199px) {*/
+/*    .content-title h1 {*/
+/*        font-size: 110px;*/
+/*    }*/
+
+/*    .content-title img {*/
+/*        width: 67px;*/
+/*        height: 53px;*/
+/*        margin-bottom: 10px;*/
+/*        margin-left: 185px;*/
+/*    }*/
+
+/*    .content-title span {*/
+/*        margin-left: 16px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 300px;*/
+/*    }*/
+
+/*    .stages-block-number {*/
+/*        margin-right: 220px;*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 65px);*/
+/*    }*/
+
+/*    .format-title img {*/
+/*        margin-left: 345px;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 940px;*/
+/*    }*/
+
+/*    .director-title img {*/
+/*        margin-left: 368px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-next {*/
+/*        right: calc(10% - 50px);*/
+/*    }*/
+
+/*    .coaches-slick .slick-prev {*/
+/*        left: calc(100% - 160px);*/
+/*    }*/
+
+/*    .accordion-number {*/
+/*        margin-right: 100px;*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        margin-left: 145px;*/
+/*        max-width: 700px;*/
+/*    }*/
+/*}*/
+
+/*!*768-1023*!*/
+/*@media screen and (max-width: 1023px) {*/
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 280px;*/
+/*    }*/
+
+/*    .reasons-title h2, .advantages-title h2, .format-title h2, .stages-title h2, .director-title h2, .coaches-title h2,*/
+/*    .training-title h2, .reviews-title h2, .questions-title h2, .contacts-title h2, .about-title h2, .price-title h2,*/
+/*    .schedule-title h2, .competitions-title h2, .competitions-achievements-title h2, .gallery-title h2,*/
+/*    .our-contacts-title h2, .our-address-title h2, .not-found-title h2 {*/
+/*        font-size: 80px;*/
+/*    }*/
+
+/*    .advantages-container {*/
+/*        padding: 60px 20px;*/
+/*        height: 900px;*/
+/*    }*/
+
+/*    .advantages-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 11px;*/
+/*        margin-left: 215px;*/
+/*    }*/
+
+/*    .advantages-title h2 {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+
+/*    .advantages-block-blue, .advantages-block {*/
+/*        width: 369px;*/
+/*        height: 216px;*/
+/*    }*/
+
+/*    .advantages-block-blue p {*/
+/*        font-size: 15px;*/
+/*        max-width: 292px;*/
+/*    }*/
+
+/*    .advantages-block:nth-child(1) {*/
+/*        transform: translateX(-49%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(2) {*/
+/*        transform: translateX(49%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(3) {*/
+/*        transform: translateY(95%) translateX(-49%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(4) {*/
+/*        transform: translateY(95%) translateX(49%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(5) {*/
+/*        transform: translateY(178%) translateX(0%);*/
+/*    }*/
+
+/*    .format-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 270px;*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 50px);*/
+/*    }*/
+
+/*    .stages-block-number {*/
+/*        margin-right: 142px;*/
+/*    }*/
+
+/*    .stages-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 35px;*/
+/*    }*/
+
+/*    .director-biography-block {*/
+/*        width: 359px;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 728px;*/
+/*    }*/
+
+/*    .director-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 296px;*/
+/*    }*/
+
+/*    .director-title h2 {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+
+/*    .coaches-container {*/
+/*        margin-top: 60px;*/
+/*    }*/
+
+/*    .coaches-slick {*/
+/*        margin-top: 128px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-prev {*/
+/*        left: calc(100% - 140px);*/
+/*    }*/
+
+/*    .coaches-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 0;*/
+/*    }*/
+
+/*    .training-box .slick-slide {*/
+/*        margin: 20px 10px 0;*/
+/*        box-sizing: border-box;*/
+/*        width: 482px;*/
+/*        height: 274px;*/
+/*    }*/
+
+/*    .training-box .slick-list {*/
+/*        height: 304px;*/
+/*    }*/
+
+/*    .training-box .slick-track {*/
+/*        top: 15px;*/
+/*    }*/
+
+/*    .training-box .slick-list.draggable {*/
+/*        max-width: 1400px;*/
+/*    }*/
+
+/*    .training-box .slick-prev:before {*/
+/*        content: url("/img/pages/main/slickprev.png");*/
+/*    }*/
+
+/*    .training-box .slick-next:before {*/
+/*        content: url("/img/pages/main/slicknext.png");*/
+/*    }*/
+
+/*    .training-box .slick-prev {*/
+/*        left: calc(100% - 140px);*/
+/*    }*/
+
+/*    .training-box .slick-next {*/
+/*        right: calc(10% - 40px);*/
+/*    }*/
+
+/*    .training-box .slick-prev, .training-box .slick-next {*/
+/*        top: -5%;*/
+/*    }*/
+
+/*    .training-block {*/
+/*        padding: 40px;*/
+/*        max-width: 482px;*/
+/*        height: 258px;*/
+/*    }*/
+
+/*    .training-block-list {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+
+/*    .training-block-text {*/
+/*        max-width: 401px;*/
+/*    }*/
+
+/*    .training-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 270px;*/
+/*    }*/
+
+/*    .training-title h2 {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .training-title {*/
+/*        display: flex;*/
+/*    }*/
+
+/*    .training-title h3 {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .training-left {*/
+/*        margin-left: -120px;*/
+/*    }*/
+
+/*    .reviews-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 80px;*/
+/*    }*/
+
+/*    .reviews-info .slick-prev {*/
+/*        left: calc(100% - 125px);*/
+/*    }*/
+
+/*    .record-block {*/
+/*        padding: 208px 202px;*/
+/*    }*/
+
+/*    .record-title {*/
+/*        font-size: 45px;*/
+/*        max-width: 321px;*/
+/*        margin-top: 16px;*/
+/*    }*/
+
+/*    .questions-title {*/
+/*        padding: 60px 0 0 20px;*/
+/*    }*/
+
+/*    .questions-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 280px;*/
+/*    }*/
+
+/*    .accordion-number {*/
+/*        margin-right: 50px;*/
+/*    }*/
+
+/*    .accordion-title {*/
+/*        max-width: 500px;*/
+/*    }*/
+
+/*    .accordion-title p {*/
+/*        font-size: 26px;*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        margin-left: 95px;*/
+/*        max-width: 550px;*/
+/*    }*/
+
+/*    .contacts-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 30px;*/
+/*    }*/
+
+/*    .contact-title {*/
+/*        font-size: 26px;*/
+/*        max-width: 418px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 960px) {*/
+/*    .main-blocks, .about-main-blocks {*/
+/*        padding: 60px 20px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 236px;*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 35px);*/
+/*    }*/
+
+/*    .format-blocks .slick-prev {*/
+/*        left: calc(100% - 150px);*/
+/*    }*/
+
+/*    .reasons-container {*/
+/*        padding: 60px 20px;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 700px;*/
+/*    }*/
+
+/*    .accordion-number {*/
+/*        margin-right: 16px;*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        margin-left: 60px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 826px) {*/
+/*    .director-biography-block {*/
+/*        width: 328px;*/
+/*    }*/
+
+/*    .reviews-info .slick-next {*/
+/*        right: calc(10% - 30px);*/
+/*    }*/
+
+/*    .reviews-info .slick-prev {*/
+/*        left: calc(100% - 135px);*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        max-width: 500px;*/
+/*    }*/
+/*}*/
+
+/*!*580-767*!*/
+/*@media screen and (max-width: 767px) {*/
+/*    .content {*/
+/*        padding: 143px 16px 109px;*/
+/*    }*/
+
+/*    .content-title h1 {*/
+/*        font-size: 80px;*/
+/*    }*/
+
+/*    .content-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 135px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 180px;*/
+/*    }*/
+
+/*    .main-block-heading, .about-main-block-heading {*/
+/*        font-size: 45px;*/
+/*        max-width: 466px;*/
+/*    }*/
+
+/*    .main-block-heading br, .about-main-block-heading br {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .reasons-title h2, .advantages-title h2, .format-title h2, .stages-title h2, .director-title h2, .coaches-title h2,*/
+/*    .training-title h3, .reviews-title h2, .questions-title h2, .contacts-title h2, .about-title h2, .price-title h2,*/
+/*    .schedule-title h2, .camp-title h2, .competitions-title h2, .competitions-achievements-title h2, .gallery-title h2,*/
+/*    .our-contacts-title h2, .our-address-title h2, .not-found-title h2 {*/
+/*        font-size: 60px;*/
+/*    }*/
+
+/*    .reasons-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 160px;*/
+/*    }*/
+
+/*    .reasons-title h2 {*/
+/*        line-height: 100%;*/
+/*    }*/
+
+/*    .advantages-container {*/
+/*        padding: 40px 16px;*/
+/*        height: 1100px;*/
+/*    }*/
+
+/*    .advantages-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 160px;*/
+/*    }*/
+
+/*    .advantages-title h2 {*/
+/*        line-height: 100%;*/
+/*    }*/
+
+/*    .advantages-block-blue, .advantages-block {*/
+/*        width: 343px;*/
+/*        height: 190px;*/
+/*    }*/
+
+/*    .advantages-block-blue p {*/
+/*        font-size: 12px;*/
+/*        max-width: 248px;*/
+/*    }*/
+
+/*    .advantages-block:nth-child(1) {*/
+/*        transform: translateX(0%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(2) {*/
+/*        transform: translateX(0%) translateY(90%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(3) {*/
+/*        transform: translateY(180%) translateX(0%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(4) {*/
+/*        transform: translateY(270%) translateX(0%);*/
+/*    }*/
+
+/*    .advantages-block:nth-child(5) {*/
+/*        transform: translateY(360%) translateX(0%);*/
+/*    }*/
+
+/*    .partners-container {*/
+/*        padding: 80px 16px;*/
+/*    }*/
+
+/*    .partners-title {*/
+/*        font-size: 45px;*/
+/*    }*/
+
+/*    .partners-block-title {*/
+/*        font-size: 26px;*/
+/*    }*/
+
+/*    .partners-block-logo-title {*/
+/*        font-size: 26px;*/
+/*        margin-bottom: 24px;*/
+/*    }*/
+
+/*    .partners-block-logo {*/
+/*        margin-top: 60px;*/
+/*    }*/
+
+/*    .format-container {*/
+/*        padding: 60px 0 60px 20px;*/
+/*    }*/
+
+/*    .format-blocks {*/
+/*        margin-top: 128px;*/
+/*        padding: 0 0 43px 0;*/
+/*    }*/
+
+/*    .format-title img {*/
+/*        margin-left: 205px;*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .format-title h2 {*/
+/*        line-height: 100%;*/
+/*    }*/
+
+/*    .format-blocks .slick-slide {*/
+/*        margin: 20px 10px 0;*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 15px);*/
+/*    }*/
+
+/*    .stages-container {*/
+/*        padding: 60px 20px;*/
+/*    }*/
+
+/*    .stages-block-number {*/
+/*        margin-right: 20px;*/
+/*    }*/
+
+/*    .stages-title h2 {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .stages-block-title {*/
+/*        text-align: left;*/
+/*    }*/
+
+/*    .stages-title img {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .director-container {*/
+/*        padding: 60px 0;*/
+/*    }*/
+
+/*    .director-biography-block {*/
+/*        width: 343px;*/
+/*    }*/
+
+/*    .director-biography {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 580px;*/
+/*    }*/
+
+/*    .director-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 210px;*/
+/*    }*/
+
+/*    .director-coach {*/
+/*        padding: 0;*/
+/*    }*/
+
+/*    .coaches-slick {*/
+/*        padding: 0 0 0 20px;*/
+/*    }*/
+
+/*    .coaches-title img {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .coaches-title h2 {*/
+/*        margin-bottom: 28px;*/
+/*    }*/
+
+/*    .coaches-text {*/
+/*        max-width: 400px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-next {*/
+/*        right: calc(10% - 40px);*/
+/*    }*/
+
+/*    .coaches-slick .slick-prev {*/
+/*        left: calc(100% - 120px);*/
+/*    }*/
+
+/*    .coach {*/
+/*        max-width: 482px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-slide {*/
+/*        width: 482px;*/
+/*    }*/
+
+/*    .coach-title {*/
+/*        font-size: 26px;*/
+/*        margin-bottom: 48px;*/
+/*    }*/
+
+/*    .coach-text p {*/
+/*        max-width: 402px;*/
+/*    }*/
+
+/*    .coach-text {*/
+/*        margin-top: -60px;*/
+/*    }*/
+
+/*    .training-container {*/
+/*        padding: 60px 0 60px 20px;*/
+/*    }*/
+
+/*    .training-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 170px;*/
+/*    }*/
+
+/*    .training-box .slick-next {*/
+/*        right: calc(10% - 20px);*/
+/*    }*/
+
+/*    .training-block-title {*/
+/*        font-size: 26px;*/
+/*    }*/
+
+/*    .training-box .slick-list {*/
+/*        margin: 0;*/
+/*    }*/
+
+/*    .record-block {*/
+/*        padding: 163px 144px;*/
+/*    }*/
+
+/*    .reviews-description {*/
+/*        padding: 60px 20px 0;*/
+/*    }*/
+
+/*    .reviews-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 60px;*/
+/*    }*/
+
+/*    .reviews-info {*/
+/*        padding: 0 0 60px 20px;*/
+/*    }*/
+
+/*    .reviews-text {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .reviews-text.duble {*/
+/*        display: flex;*/
+/*        justify-content: center;*/
+/*        padding-bottom: 60px;*/
+/*        margin-right: 0;*/
+/*    }*/
+
+/*    .reviews-text.duble a {*/
+/*        margin-right: 0;*/
+/*    }*/
+
+/*    .review-block-title {*/
+/*        font-size: 26px;*/
+/*    }*/
+
+/*    .questions-title img {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .questions-title h2 {*/
+/*        margin-bottom: 30px;*/
+/*    }*/
+
+/*    .accordion {*/
+/*        padding: 0 20px 60px;*/
+/*    }*/
+
+/*    .contacts-container {*/
+/*        padding: 60px 20px;*/
+/*    }*/
+
+/*    .contacts-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 20px;*/
+/*    }*/
+
+/*    .contacts-title h2 {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 700px) {*/
+/*    .review, .reviews-info .slick-slide {*/
+/*        max-width: 570px;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots {*/
+/*        max-width: 660px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots li {*/
+/*        max-width: 660px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-list.draggable {*/
+/*        max-width: 660px;*/
+/*    }*/
+
+/*    .reviews-info .slick-next {*/
+/*        right: calc(10% - 0px);*/
+/*    }*/
+
+/*    .reviews-info .slick-prev {*/
+/*        left: calc(100% - 150px);*/
+/*    }*/
+
+/*    .ui-accordion .ui-accordion-header {*/
+/*        align-items: flex-start;*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .accordion-number {*/
+/*        margin-right: 0;*/
+/*    }*/
+
+/*    .accordion-title p {*/
+/*        margin-top: 12px;*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        margin-left: 0;*/
+/*    }*/
+
+/*    .contact-address {*/
+/*        align-items: flex-start;*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .contact-title {*/
+/*        order: 2;*/
+/*    }*/
+
+/*    .contact-text {*/
+/*        order: 1;*/
+/*        margin-bottom: 12px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 610px) {*/
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 166px;*/
+/*    }*/
+
+/*    .main-block, .about-main-block {*/
+/*        padding: 20px;*/
+/*    }*/
+
+/*    .main-block-line, .main-block-title.des, .main-block-title.des1,*/
+/*    .about-main-block-line, .about-main-block-title.des,*/
+/*    .about-main-block-title.des1 {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .about-main-block:first-child {*/
+/*        margin-top: 0;*/
+/*    }*/
+
+/*    .coaches-slick .slick-next {*/
+/*        right: calc(10% - 15px);*/
+/*    }*/
+
+/*    .training-left {*/
+/*        margin-left: -90px;*/
+/*    }*/
+
+/*    .training-box .slick-next {*/
+/*        right: calc(10% - 0px);*/
+/*    }*/
+
+/*    .record-block {*/
+/*        padding: 152px 118px;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots {*/
+/*        max-width: 570px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots li {*/
+/*        max-width: 570px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .review-block-text p {*/
+/*        height: 160px;*/
+/*        overflow: hidden;*/
+/*        mask-image: linear-gradient(to top, transparent -15%, #000 70% 70%);*/
+/*    }*/
+
+/*    .review::after {*/
+/*        content: '';*/
+/*        position: absolute;*/
+/*        bottom: 20px;*/
+/*        left: 50%;*/
+/*        transform: translateX(-50%);*/
+/*        width: 8%;*/
+/*        height: 2px;*/
+/*        background-color: #0174DE;*/
+/*        z-index: 1;*/
+/*    }*/
+
+/*    .review, .reviews-info .slick-slide {*/
+/*        max-width: 540px;*/
+/*    }*/
+
+/*    .accordion-title {*/
+/*        max-width: 400px;*/
+/*    }*/
+
+/*    .accordion-title p {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        font-size: 12px;*/
+/*        max-width: 450px;*/
+/*    }*/
+/*}*/
+
+/*!*480-579*!*/
+/*@media screen and (max-width: 579px) {*/
+/*    .content {*/
+/*        padding: 143px 16px 109px;*/
+/*    }*/
+
+/*    .content-title h1 {*/
+/*        font-size: 60px;*/
+/*    }*/
+
+/*    .content-title img {*/
+/*        width: 38px;*/
+/*        height: 30px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 102px;*/
+/*    }*/
+
+/*    .content-skills p {*/
+/*        padding: 8px 12px;*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .content-skills {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .content-skills p:nth-child(2) {*/
+/*        margin: 0 8px;*/
+/*    }*/
+
+/*    .content-title span {*/
+/*        margin-left: 10px;*/
+/*    }*/
+
+/*    .content-title img {*/
+/*        margin-left: 50px;*/
+/*    }*/
+
+/*    .main-container, .about-main-container {*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .marquee {*/
+/*        margin: 20px 0;*/
+/*    }*/
+
+/*    .main-blocks, .about-main-blocks {*/
+/*        padding: 40px 16px;*/
+/*        gap: 8px;*/
+/*    }*/
+
+/*    .main-block, .about-main-block {*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .main-block-heading, .about-main-block-heading {*/
+/*        font-size: 30px;*/
+/*        max-width: 315px;*/
+/*    }*/
+
+/*    .main-block-title, .about-main-block-title {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .main-block-but, .about-main-block-but {*/
+/*        padding: 8px 12px;*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .main-block-but:first-child, .about-main-block-but:first-child {*/
+/*        margin-right: 8px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 200px;*/
+/*    }*/
+
+/*    .main-image img:last-child, .about-main-image img:last-child {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .main-image img:nth-child(2), .about-main-image img:nth-child(2) {*/
+/*        margin-right: 0;*/
+/*    }*/
+
+/*    .main-block-line {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .main-block-text, .about-main-block-text {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+
+/*    .main-block-box, .about-main-block-box {*/
+/*        margin-top: 12px;*/
+/*    }*/
+
+/*    .reasons, .advantages, .partners, .format, .stages, .running, .director, .training, .record, .reviews, .questions,*/
+/*    .contacts, .footer, .schedule-general, .camp-daily, .competitions {*/
+/*        margin-top: 5px;*/
+/*    }*/
+
+/*    .reasons-container {*/
+/*        padding: 42px 16px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .reasons-title {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .reasons-title h2, .advantages-title h2, .format-title h2, .stages-title h2, .director-title h2, .coaches-title h2,*/
+/*    .training-title h3, .reviews-title h2, .questions-title h2, .contacts-title h2, .about-title h2, .price-title h2,*/
+/*    .schedule-title h2, .camp-title h2, .competitions-title h2, .competitions-achievements-title h2, .gallery-title h2,*/
+/*    .our-contacts-title h2, .our-address-title h2, .not-found-title h2 {*/
+/*        font-size: 40px;*/
+/*    }*/
+
+/*    .reasons-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 125px;*/
+/*    }*/
+
+/*    .reasons-text {*/
+/*        font-size: 12px;*/
+/*        text-align: left;*/
+/*    }*/
+
+/*    .reasons-blocks {*/
+/*        margin-top: 40px;*/
+/*    }*/
+
+/*    .reasons-block {*/
+/*        padding: 20px;*/
+/*        border-radius: 16px;*/
+/*        margin-bottom: 8px;*/
+/*    }*/
+
+/*    .reasons-block:last-child {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .reasons-block-list {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .reasons-block-title {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .reasons-block-text {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .reasons-block-number {*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*    }*/
+
+/*    .advantages-container {*/
+/*        height: 1070px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .advantages-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 145px;*/
+/*    }*/
+
+/*    .partners-container {*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .partners-title {*/
+/*        font-size: 30px;*/
+/*        max-width: 295px;*/
+/*        margin-bottom: 80px;*/
+/*    }*/
+
+/*    .partners-block {*/
+/*        padding: 20px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .partners-block-title {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .partners-block-text ul li {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .partners-block-logo {*/
+/*        margin-top: 40px;*/
+/*    }*/
+
+/*    .partners-block-logo-title {*/
+/*        margin-bottom: 20px;*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .partners-block-icons {*/
+/*        max-width: 234px;*/
+/*    }*/
+
+/*    .partner-logo img {*/
+/*        width: 70px;*/
+/*        height: 50px;*/
+/*    }*/
+
+/*    .format-container {*/
+/*        border-radius: 20px;*/
+/*        padding: 40px 16px;*/
+/*    }*/
+
+/*    .format-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 130px;*/
+/*    }*/
+
+/*    .format-text br {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .format-title {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .format-text {*/
+/*        font-size: 12px;*/
+/*        text-align: left;*/
+/*    }*/
+
+/*    .format-blocks {*/
+/*        margin-top: 100px;*/
+/*    }*/
+
+/*    .format-block {*/
+/*        padding: 20px;*/
+/*        max-width: 343px;*/
+/*        height: 493px;*/
+/*    }*/
+
+/*    .format-block-image img {*/
+/*        width: 303px;*/
+/*        height: 240px;*/
+/*    }*/
+
+/*    .format-block-title {*/
+/*        margin-top: 12px;*/
+/*        font-size: 30px;*/
+/*        line-height: 92.5%;*/
+/*        max-width: 270px;*/
+/*    }*/
+
+/*    .format-blocks .slick-slide {*/
+/*        width: 343px;*/
+/*        height: 493px;*/
+/*    }*/
+
+/*    .format-block-text {*/
+/*        font-family: 'Inter-Regular', sans-serif;*/
+/*        font-size: 12px;*/
+/*        line-height: 140%;*/
+/*        max-width: 303px;*/
+/*        margin-top: 8px;*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 10px);*/
+/*    }*/
+
+/*    .format-blocks .slick-prev {*/
+/*        left: calc(100% - 110px);*/
+/*    }*/
+
+/*    .format-blocks .slick-list {*/
+/*        margin: 0;*/
+/*    }*/
+
+/*    .stages-container {*/
+/*        padding: 40px 16px;*/
+/*        overflow-x: hidden;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .stages-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 40px;*/
+/*    }*/
+
+/*    .stages-block {*/
+/*        padding: 10px 20px;*/
+/*        margin-bottom: 2px;*/
+/*    }*/
+
+/*    .stages-block-number {*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .stages-block-title {*/
+/*        font-size: 12px;*/
+/*        max-width: 264px;*/
+/*    }*/
+
+/*    .director-container {*/
+/*        padding: 40px 16px;*/
+/*        border-radius: 20px;*/
+/*        overflow-x: hidden;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 480px;*/
+/*    }*/
+
+/*    .director-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 140px;*/
+/*    }*/
+
+/*    .director-biography {*/
+/*        margin-top: 12px;*/
+/*    }*/
+
+/*    .director-title h2 {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .director-biography-block {*/
+/*        padding: 20px;*/
+/*        margin-top: 8px;*/
+/*        height: auto;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .director-biography-block-title {*/
+/*        font-size: 20px;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .director-biography-block-text {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .coaches-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 10px;*/
+/*    }*/
+
+/*    .coaches-title h2 {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .coaches-text {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .coach {*/
+/*        max-width: 343px;*/
+/*        height: 480px;*/
+/*        padding: 20px;*/
+/*        margin-right: 0;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .coach-title {*/
+/*        font-size: 20px;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .coach-text p {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .coach-text {*/
+/*        margin-top: -40px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-slide {*/
+/*        width: 343px;*/
+/*        height: 480px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-list.draggable {*/
+/*        width: 600px;*/
+/*    }*/
+
+/*    .coaches-slick {*/
+/*        border-radius: 20px;*/
+/*        margin-top: 100px;*/
+/*        padding: 0;*/
+/*    }*/
+
+/*    .coaches-slick .slick-prev {*/
+/*        left: calc(100% - 110px);*/
+/*    }*/
+
+/*    .coaches-slick .slick-next {*/
+/*        right: calc(10% - 10px);*/
+/*    }*/
+
+/*    .training-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 110px;*/
+/*    }*/
+
+/*    .training-container {*/
+/*        padding: 42px 16px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .training-box {*/
+/*        margin-top: 60px;*/
+/*    }*/
+
+/*    .training-block {*/
+/*        padding: 20px;*/
+/*        max-width: 343px;*/
+/*        height: 229px;*/
+/*    }*/
+
+/*    .training-box .slick-slide {*/
+/*        width: 343px;*/
+/*        height: 229px;*/
+/*    }*/
+
+/*    .training-box .slick-list {*/
+/*        height: 274px;*/
+/*    }*/
+
+/*    .training-block-list {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .training-block-title {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .training-block-number {*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .training-block-text {*/
+/*        font-size: 12px;*/
+/*        max-width: 272px;*/
+/*    }*/
+
+/*    .record-block {*/
+/*        padding: 145px 82px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .record-image {*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .record-text {*/
+/*        font-size: 15px;*/
+/*    }*/
+
+/*    .record-title {*/
+/*        font-size: 30px;*/
+/*        margin: 8px 0 31px;*/
+/*        max-width: 244px;*/
+/*    }*/
+
+/*    .reviews-info {*/
+/*        padding: 0 0 40px 16px;*/
+/*    }*/
+
+/*    .reviews-container {*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .reviews-description {*/
+/*        padding: 40px 16px 0;*/
+/*    }*/
+
+/*    .reviews-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 25px;*/
+/*    }*/
+
+/*    .reviews-text.duble {*/
+/*        padding-bottom: 40px;*/
+/*    }*/
+
+/*    .reviews-info .slick-next {*/
+/*        right: calc(10% - 10px);*/
+/*    }*/
+
+/*    .reviews-info .slick-prev {*/
+/*        left: calc(100% - 130px);*/
+/*    }*/
+
+/*    .review, .reviews-info .slick-slide {*/
+/*        max-width: 450px;*/
+/*        height: 260px;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots {*/
+/*        max-width: 450px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots li {*/
+/*        max-width: 450px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-list.draggable {*/
+/*        max-width: 600px;*/
+/*    }*/
+
+/*    .custom-close svg {*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*    }*/
+
+/*    .custom-close {*/
+/*        top: -20% !important;*/
+/*        right: 10% !important;*/
+/*    }*/
+
+/*    .questions-container {*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .questions-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 170px;*/
+/*    }*/
+
+/*    .questions-title h2 {*/
+/*        text-align: center;*/
+/*    }*/
+
+/*    .accordion {*/
+/*        padding: 0 16px 60px;*/
+/*    }*/
+
+/*    .accordion-number {*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .ui-accordion .ui-accordion-header {*/
+/*        padding: 20px;*/
+/*    }*/
+
+/*    .ui-accordion .ui-accordion-content {*/
+/*        padding: 20px;*/
+/*    }*/
+
+/*    .accordion-header.ui-accordion-header-active.ui-state-active {*/
+/*        padding-bottom: 0;*/
+/*    }*/
+
+/*    .accordion-content p {*/
+/*        margin-bottom: 0;*/
+/*    }*/
+
+/*    .arrow-icon {*/
+/*        width: 20px;*/
+/*        height: 20px;*/
+/*        top: 30px;*/
+/*        right: 20px;*/
+/*    }*/
+
+/*    .contacts-container {*/
+/*        border-radius: 20px;*/
+/*        padding: 40px 16px;*/
+/*    }*/
+
+/*    .contacts-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 15px;*/
+/*    }*/
+
+/*    .contacts-title h2 {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .contact-title {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .contact-text {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    #map {*/
+/*        height: 400px;*/
+/*    }*/
+/*}*/
+
+/*!*375-479*!*/
+/*@media screen and (max-width: 479px) {*/
+/*    .marquee {*/
+/*        padding: 10px 0;*/
+/*        align-items: normal;*/
+/*    }*/
+
+/*    .marquee p {*/
+/*        font-size: 15px;*/
+/*    }*/
+
+/*    .marquee-line svg {*/
+/*        width: 12px;*/
+/*        height: 12px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 166px;*/
+/*    }*/
+
+/*    .advantages-container {*/
+/*        height: 1060px;*/
+/*    }*/
+
+/*    .stages-block {*/
+/*        padding: 10px 0 10px 10px;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 343px;*/
+/*        height: 140px;*/
+/*    }*/
+
+/*    .training-left {*/
+/*        margin-left: -40px;*/
+/*    }*/
+
+/*    .training-box .slick-prev {*/
+/*        left: calc(100% - 120px);*/
+/*    }*/
+
+/*    .record-block {*/
+/*        padding: 124px 82px;*/
+/*    }*/
+
+/*    .review {*/
+/*        padding: 20px;*/
+/*        height: 204px;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .review, .reviews-info .slick-slide {*/
+/*        max-width: 340px;*/
+/*        height: 204px;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots {*/
+/*        max-width: 340px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots li {*/
+/*        max-width: 340px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-list.draggable {*/
+/*        max-width: 500px;*/
+/*    }*/
+
+/*    .reviews-text-action {*/
+/*        font-size: 10px;*/
+/*    }*/
+
+/*    .reviews-text a, .review-block-date {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .review-block-text p {*/
+/*        font-size: 12px;*/
+/*        height: 100px;*/
+/*    }*/
+
+/*    .review-block-title {*/
+/*        font-size: 20px;*/
+/*    }*/
+
+/*    .reviews-info .slick-next {*/
+/*        right: calc(10% - 0px);*/
+/*    }*/
+
+/*    .accordion-title {*/
+/*        max-width: 312px;*/
+/*    }*/
+
+/*    #map {*/
+/*        height: 350px;*/
+/*    }*/
+
+/*    .contact-title {*/
+/*        max-width: 300px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 440px) {*/
+/*    .record-block {*/
+/*        padding: 80px 82px;*/
+/*    }*/
+
+/*    .accordion-title p {*/
+/*        letter-spacing: -0.03em;*/
+/*    }*/
+
+/*    .arrow-icon {*/
+/*        width: 14px;*/
+/*        height: 14px;*/
+/*    }*/
+/*}*/
+
+/*!*320-374*!*/
+/*@media screen and (max-width: 374px) {*/
+/*    .content-title h1 {*/
+/*        font-size: 50px;*/
+/*    }*/
+
+/*    .content-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 33px;*/
+/*    }*/
+
+/*    .content {*/
+/*        padding: 123px 16px 89px;*/
+/*    }*/
+
+/*    .content-skills {*/
+/*        margin-bottom: 10px;*/
+/*    }*/
+
+/*    .main-image img, .about-main-image img {*/
+/*        max-width: 140px;*/
+/*    }*/
+
+/*    .main-image img:nth-child(2), .about-main-image img:nth-child(2) {*/
+/*        margin-left: 10px;*/
+/*    }*/
+
+/*    .main-block-heading, .about-main-block-heading {*/
+/*        max-width: 260px;*/
+/*    }*/
+
+/*    .reasons-title img {*/
+/*        margin-left: 70px;*/
+/*    }*/
+
+/*    .advantages-container {*/
+/*        height: 990px;*/
+/*    }*/
+
+/*    .advantages-title img {*/
+/*        margin-left: 110px;*/
+/*    }*/
+
+/*    .advantages-block-blue, .advantages-block {*/
+/*        width: 313px;*/
+/*        height: 175px;*/
+/*    }*/
+
+/*    .format-blocks .slick-next {*/
+/*        right: calc(10% - 10px);*/
+/*    }*/
+
+/*    .format-block-image img {*/
+/*        width: 248px;*/
+/*        height: 210px;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .format-block {*/
+/*        max-width: 288px;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .format-block-title {*/
+/*        font-size: 28px;*/
+/*    }*/
+
+/*    .format-title img {*/
+/*        margin-left: 100px;*/
+/*    }*/
+
+/*    .format-title h2 {*/
+/*        font-size: 39px;*/
+/*    }*/
+
+/*    .format-blocks {*/
+/*        padding: 0;*/
+/*    }*/
+
+/*    .stages-block-title {*/
+/*        max-width: 220px;*/
+/*    }*/
+
+/*    .director-biography-block {*/
+/*        width: 300px;*/
+/*    }*/
+
+/*    .director-image img {*/
+/*        max-width: 300px;*/
+/*        height: 120px;*/
+/*    }*/
+
+/*    .director-title img {*/
+/*        margin-left: 105px;*/
+/*    }*/
+
+/*    .coach {*/
+/*        max-width: 290px;*/
+/*    }*/
+
+/*    .coaches-slick .slick-prev {*/
+/*        left: calc(100% - 95px);*/
+/*    }*/
+
+/*    .coach-plus svg {*/
+/*        width: 53px;*/
+/*        height: 26px;*/
+/*    }*/
+
+/*    .training-left {*/
+/*        margin-left: -18px;*/
+/*    }*/
+
+/*    .training-box .slick-prev {*/
+/*        left: calc(100% - 100px);*/
+/*    }*/
+
+/*    .training-block {*/
+/*        max-width: 290px;*/
+/*    }*/
+
+/*    .training-title img {*/
+/*        margin-left: 80px;*/
+/*    }*/
+
+/*    .record-block {*/
+/*        padding: 62px 48px;*/
+/*    }*/
+
+/*    .reviews-info .slick-prev {*/
+/*        left: calc(100% - 110px);*/
+/*    }*/
+
+/*    .review {*/
+/*        padding: 15px;*/
+/*    }*/
+
+/*    .review, .reviews-info .slick-slide {*/
+/*        max-width: 290px;*/
+/*        height: 190px;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots {*/
+/*        max-width: 290px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-dots li {*/
+/*        max-width: 290px;*/
+/*        width: 100%;*/
+/*    }*/
+
+/*    .reviews-info .slick-list.draggable {*/
+/*        max-width: 300px;*/
+/*    }*/
+
+/*    .review-block-text p {*/
+/*        height: 120px;*/
+/*    }*/
+
+/*    .review-block-date {*/
+/*        padding: 10px;*/
+/*    }*/
+
+/*    .mfp-content .review-block-text p {*/
+/*        margin-top: 20px;*/
+/*    }*/
+
+/*    .contact-title.cont {*/
+/*        max-width: 230px;*/
+/*    }*/
+
+/*    #map {*/
+/*        height: 300px;*/
+/*    }*/
+/*}*/

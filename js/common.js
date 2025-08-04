@@ -1,18 +1,99 @@
 document.addEventListener('DOMContentLoaded', function () {
+    //
+    // // Бургер и меню
+    // const burger = document.querySelector('.burger');
+    // const menu = document.querySelector('.header-menu');
+    // const headerContainer = document.querySelector('.header-container');
+    // const overlay = document.querySelector('.modal-overlay');
+    //
+    //
+    // if (burger && menu && headerContainer && overlay) {
+    //     // Переключение меню
+    //     function toggleMenu() {
+    //         menu.classList.toggle('open');
+    //         headerContainer.classList.toggle('menu-open');
+    //         overlay.classList.toggle('active');
+    //         burger.classList.toggle('active');
+    //     }
+    //
+    //     // Закрытие при клике на overlay
+    //     overlay.addEventListener('click', () => {
+    //         menu.classList.remove('open');
+    //         headerContainer.classList.remove('menu-open');
+    //         overlay.classList.remove('active');
+    //         burger.classList.remove('active');
+    //         document.querySelector('.success-popup').style.display = 'none';
+    //     });
+    //
+    //     // Закрытие при клике на пункт меню
+    //     document.querySelectorAll('.header-menu a').forEach(item => {
+    //         item.addEventListener('click', () => {
+    //             menu.classList.remove('open');
+    //             headerContainer.classList.remove('menu-open');
+    //             overlay.classList.remove('active');
+    //             burger.classList.remove('active');
+    //             document.querySelector('.success-popup').style.display = 'none';
+    //         });
+    //     });
+    //
+    //
+    //     // Popup
+    //     function showPopup() {
+    //         const popup = document.querySelector('.success-popup');
+    //         popup.style.display = 'flex';
+    //     }
+    //
+    //     // Обработчик закрытия popup
+    //     document.querySelector('.close-btn').addEventListener('click', () => {
+    //         document.querySelector('.success-popup').style.display = 'none';
+    //         modalOverlay.classList.remove('active');
+    //
+    //     });
+    // }
+    // burger.addEventListener('click', (e) => {
+    //     e.stopPropagation();
+    //
+    //     // Всегда закрываем попапы
+    //     const successPopup = document.querySelector('.success-popup');
+    //     if (successPopup) successPopup.style.display = 'none';
+    //
+    //     if (modal && modal.style.display === 'block') {
+    //         modal.style.display = 'none';
+    //     }
+    //
+    //     toggleMenu();
+    // });
+    //
+    //
 
-    // Бургер и меню
+
     const burger = document.querySelector('.burger');
     const menu = document.querySelector('.header-menu');
     const headerContainer = document.querySelector('.header-container');
     const overlay = document.querySelector('.modal-overlay');
+    const modal = document.querySelector('.modal-form');
 
     if (burger && menu && headerContainer && overlay) {
         // Переключение меню
         function toggleMenu() {
-            menu.classList.toggle('open');
-            headerContainer.classList.toggle('menu-open');
-            overlay.classList.toggle('active');
-            burger.classList.toggle('active');
+            const isMenuOpen = menu.classList.contains('open');
+
+            if (isMenuOpen) {
+                // Закрываем меню
+                menu.classList.remove('open');
+                headerContainer.classList.remove('menu-open');
+                burger.classList.remove('active');
+                // Убираем оверлей только если НЕ открыта модальная форма
+                if (modal.style.display !== 'block') {
+                    overlay.classList.remove('active');
+                }
+            } else {
+                // Открываем меню
+                menu.classList.add('open');
+                headerContainer.classList.add('menu-open');
+                burger.classList.add('active');
+                overlay.classList.add('active'); // ← гарантируем добавление
+            }
         }
 
         // Закрытие при клике на overlay
@@ -21,6 +102,11 @@ document.addEventListener('DOMContentLoaded', function () {
             headerContainer.classList.remove('menu-open');
             overlay.classList.remove('active');
             burger.classList.remove('active');
+
+            const successPopup = document.querySelector('.success-popup');
+            if (successPopup) successPopup.style.display = 'none';
+
+            if (modal) modal.style.display = 'none';
         });
 
         // Закрытие при клике на пункт меню
@@ -30,43 +116,74 @@ document.addEventListener('DOMContentLoaded', function () {
                 headerContainer.classList.remove('menu-open');
                 overlay.classList.remove('active');
                 burger.classList.remove('active');
+
+                const successPopup = document.querySelector('.success-popup');
+                if (successPopup) successPopup.style.display = 'none';
             });
         });
 
-        // Обработчик для бургера
+        // Popup
+        function showPopup() {
+            const popup = document.querySelector('.success-popup');
+            if (popup) popup.style.display = 'flex';
+        }
+
+        // Обработчик закрытия popup
+        const closeBtn = document.querySelector('.close-btn');
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => {
+                const successPopup = document.querySelector('.success-popup');
+                if (successPopup) successPopup.style.display = 'none';
+                // Убираем оверлей только если НЕ открыто бургер-меню
+                if (!menu.classList.contains('open')) {
+                    overlay.classList.remove('active');
+                }
+            });
+
+        }
+    }
+
+    // Обработчик клика на бургер
+    if (burger) {
         burger.addEventListener('click', (e) => {
             e.stopPropagation();
+
+            // Закрываем попапы
+            const successPopup = document.querySelector('.success-popup');
+            if (successPopup) successPopup.style.display = 'none';
+
+            // Закрываем модальное окно, если открыто
+            if (modal && modal.style.display === 'block') {
+                modal.style.display = 'none';
+            }
+
             toggleMenu();
         });
     }
 
 
-    // Модальное окно
-    const modal = document.querySelector('.modal-form');
-    const modalOverlay = document.querySelector('.modal-overlay');
-
-
     // Кнопка header-action
     const openBtn = document.querySelector('.header-action a');
-    if (openBtn && modal && modalOverlay) {
+    if (openBtn && modal && overlay) {
         openBtn.addEventListener('click', (e) => {
             e.preventDefault();
             modal.style.display = 'block';
-            modalOverlay.classList.add('active');
+            overlay.classList.add('active');
             menu.classList.remove('open');
             headerContainer.classList.remove('menu-open');
             burger.classList.remove('active');
+            document.querySelector('.success-popup').style.display = 'none';
         });
     }
 
 
     // Кнопка header-action-none
     const openBtns = document.querySelector('.header-action-none a');
-    if (openBtns && modal && modalOverlay) {
+    if (openBtns && modal && overlay) {
         openBtns.addEventListener('click', (e) => {
             e.preventDefault();
             modal.style.display = 'block';
-            modalOverlay.classList.add('active');
+            overlay.classList.add('active');
             menu.classList.remove('open');
             headerContainer.classList.remove('menu-open');
             burger.classList.remove('active');
@@ -76,27 +193,32 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Кнопка record-action
     const openBtnRec = document.querySelector('.record-action a');
-    if (openBtnRec && modal && modalOverlay) {
+    if (openBtnRec && modal && overlay) {
         openBtnRec.addEventListener('click', (e) => {
             e.preventDefault();
             modal.style.display = 'block';
-            modalOverlay.classList.add('active');
+            overlay.classList.add('active');
         });
     }
 
 
-    // Закрытие модального окна
+    // Закрытие модального окна по крестику
     document.querySelector('.close')?.addEventListener('click', () => {
         modal.style.display = 'none';
-        modalOverlay.classList.remove('active');
+        if (!menu.classList.contains('open')) {
+            overlay.classList.remove('active'); // ✅ Убираем только если меню закрыто
+        }
     });
 
     window.addEventListener('click', (event) => {
-        if (event.target === modalOverlay || event.target === modal) {
+        if (event.target === overlay || event.target === modal) {
             modal.style.display = 'none';
-            modalOverlay.classList.remove('active');
+            if (!menu.classList.contains('open')) {
+                overlay.classList.remove('active');
+            }
         }
     });
+
 
 
     //маска телефона
@@ -223,6 +345,7 @@ document.addEventListener('DOMContentLoaded', function () {
             .then(response => response.json())
             .then(data => {
                 loader.style.display = 'none';
+                modal.style.display = 'none';
                 showPopup();
                 form.reset();
                 // Скрыть поля телефона и email
@@ -267,16 +390,6 @@ document.addEventListener('DOMContentLoaded', function () {
             interestSelect.classList.remove('invalid');
             interestError.style.display = 'none';
         }
-    });
-
-    function showPopup() {
-        const popup = document.querySelector('.success-popup');
-        popup.style.display = 'flex';
-    }
-
-    // Обработчик закрытия попапа
-    document.querySelector('.close-btn').addEventListener('click', () => {
-        document.querySelector('.success-popup').style.display = 'none';
     });
 
 

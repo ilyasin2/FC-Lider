@@ -256,6 +256,348 @@ body {
     border-radius: 20px;
 }
 
+/*!*Adaptive*!*/
+
+/*@media screen and (max-width: 1349px) {*/
+/*    .competitions-image2 img {*/
+/*        top: 0;*/
+/*    }*/
+
+/*    .competitions-achievements-blocks {*/
+/*        grid-template-columns: 1fr;*/
+/*        justify-items: center;*/
+/*    }*/
+
+/*    .competitions-achievements-block {*/
+/*        max-width: 728px;*/
+/*        width: 100%;*/
+/*    }*/
+/*}*/
+
+/*!*1024-1199*!*/
+/*@media screen and (max-width: 1199px) {*/
+/*    .competitions-title h2 {*/
+/*        font-size: 100px;*/
+/*    }*/
+
+/*    .competitions-title img {*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 45px;*/
+/*    }*/
+
+/*    .competitions-description-list {*/
+/*        margin-bottom: 294px;*/
+/*    }*/
+
+/*    .competitions-image1 img {*/
+/*        width: 113px;*/
+/*        height: 120px;*/
+/*        left: 50px;*/
+/*        border-radius: 10px;*/
+/*    }*/
+
+/*    .competitions-image2 img {*/
+/*        width: 113px;*/
+/*        height: 120px;*/
+/*        top: 55px;*/
+/*        right: 50px;*/
+/*        border-radius: 10px;*/
+/*    }*/
+
+/*    .competitions-image3 img {*/
+/*        width: 236px;*/
+/*        height: 150px;*/
+/*        left: 50px;*/
+/*        border-radius: 10px;*/
+/*    }*/
+
+/*    .competitions-image4 img {*/
+/*        width: 359px;*/
+/*        height: 174px;*/
+/*        right: 50px;*/
+/*        border-radius: 10px;*/
+/*    }*/
+/*}*/
+
+/*!*768-1023*!*/
+/*@media screen and (max-width: 1023px) {*/
+/*    .competitions-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 10px;*/
+/*        margin-left: 40px;*/
+/*    }*/
+
+/*    .competitions-achievements-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 40px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 960px) {*/
+/*    .competitions-container {*/
+/*        padding: 153px 20px 60px;*/
+/*    }*/
+
+/*    .competitions-achievements-container {*/
+/*        padding: 60px 20px;*/
+/*    }*/
+
+/*    .competitions-description-title, .competitions-why-title {*/
+/*        font-size: 45px;*/
+/*    }*/
+
+/*    .competitions-description-text {*/
+/*        margin-left: 400px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 826px) {*/
+/*    .competitions-title {*/
+/*        margin-bottom: 161px;*/
+/*    }*/
+
+/*    .competitions-descriptions {*/
+/*        margin-bottom: 16px;*/
+/*    }*/
+
+/*    .competitions-description-title {*/
+/*        margin-bottom: 28px;*/
+/*    }*/
+
+/*    .competitions-description-text {*/
+/*        margin-left: 200px;*/
+/*    }*/
+
+/*    .competitions-image1 img {*/
+/*        top: -100px;*/
+/*        left: 70px;*/
+/*    }*/
+
+/*    .competitions-image2 img {*/
+/*        right: 0;*/
+/*        top: 20px;*/
+/*    }*/
+
+/*    .competitions-image3 img {*/
+/*        left: 0;*/
+/*        top: 270px;*/
+/*    }*/
+
+/*    .competitions-image4 img {*/
+/*        top: 390px;*/
+/*        right: 0;*/
+/*    }*/
+/*}*/
+
+/*!*580-767*!*/
+/*@media screen and (max-width: 767px) {*/
+/*    .competitions-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 30px;*/
+/*    }*/
+
+/*    .competitions-description-text {*/
+/*        margin-left: 250px;*/
+/*    }*/
+
+/*    .competitions-achievements-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 30px;*/
+/*    }*/
+
+/*    .competitions-achievements-title {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 700px) {*/
+/*    .competitions-title, .competitions-description-list {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+
+/*    .competitions-image1 img, .competitions-image2 img,*/
+/*    .competitions-image3 img, .competitions-image4 img {*/
+/*        position: static;*/
+/*    }*/
+
+/*    .competitions-image1 img, .competitions-image2 img {*/
+/*        width: 167px;*/
+/*        height: 177px;*/
+/*    }*/
+
+/*    .competitions-image1 img {*/
+/*        margin-right: 9px;*/
+/*    }*/
+
+/*    .competitions-image3 img {*/
+/*        width: 343px;*/
+/*        height: 190px;*/
+/*        margin: 5px 0;*/
+/*    }*/
+
+/*    .competitions-image4 img {*/
+/*        width: 343px;*/
+/*        height: 166px;*/
+/*    }*/
+
+/*    .competitions-image {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        align-items: center;*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+
+/*    .competitions-image-block {*/
+/*        display: flex;*/
+/*    }*/
+
+/*    .competitions-description-text {*/
+/*        margin-left: 0;*/
+/*        text-align: center;*/
+/*    }*/
+
+/*    .competitions-why-title {*/
+/*        text-align: center;*/
+/*    }*/
+/*}*/
+
+/*!*480-579*!*/
+/*@media screen and (max-width: 579px) {*/
+/*    .competitions-container {*/
+/*        padding: 140px 16px 40px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .competitions-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 20px;*/
+/*    }*/
+
+/*    .competitions-descriptions {*/
+/*        margin-bottom: 8px;*/
+/*        font-size: 15px;*/
+/*    }*/
+
+/*    .competitions-description-title {*/
+/*        font-size: 30px;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .competitions-description-text {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .competitions-why-title {*/
+/*        font-size: 30px;*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .competitions-achievements-container {*/
+/*        padding: 40px 16px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .competitions-achievements-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 25px;*/
+/*    }*/
+
+/*    .competitions-achievements-blocks {*/
+/*        gap: 8px;*/
+/*    }*/
+
+/*    .competitions-achievements-block {*/
+/*        flex-direction: column;*/
+/*        max-width: 343px;*/
+/*    }*/
+
+/*    .competitions-achievements-name svg {*/
+/*        margin-bottom: 8px;*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*    }*/
+
+/*    .competitions-achievements-image img {*/
+/*        width: 343px;*/
+/*        height: 368px;*/
+/*    }*/
+
+/*    .competitions-achievements-tournament {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+
+/*    .competitions-achievements-list {*/
+/*        padding: 20px;*/
+/*    }*/
+
+/*    .competitions-achievements-place {*/
+/*        font-size: 12px;*/
+/*        margin-top: 0;*/
+/*    }*/
+
+/*    .competitions-achievements-tournament, .competitions-achievements-family {*/
+/*        font-size: 12px;*/
+/*    }*/
+/*}*/
+
+/*!*375-479*!*/
+/*@media screen and (max-width: 479px) {*/
+/*    .competitions-descriptions, .competitions-description-title {*/
+/*        text-align: left;*/
+/*    }*/
+
+/*    .competitions-description-list {*/
+/*        align-items: flex-start;*/
+/*    }*/
+
+/*    .competitions-description-title p, .competitions-description-title span {*/
+/*        margin: 0;*/
+/*    }*/
+
+/*    .competitions-description-text, .competitions-why-title {*/
+/*        text-align: left;*/
+/*    }*/
+/*}*/
+
+/*!*320-374*!*/
+/*@media screen and (max-width: 374px) {*/
+/*    .competitions-title img {*/
+/*        margin-left: 0;*/
+/*    }*/
+
+/*    .competitions-image1 img, .competitions-image2 img {*/
+/*        width: 155px;*/
+/*        height: 166px;*/
+/*    }*/
+
+/*    .competitions-image3 img, .competitions-image4 img {*/
+/*        width: 320px;*/
+/*    }*/
+
+/*    .competitions-achievements-block {*/
+/*        max-width: 288px;*/
+/*    }*/
+
+/*    .competitions-achievements-image img {*/
+/*        width: 288px;*/
+/*        height: 313px;*/
+/*    }*/
+
+/*}*/
+
+/*@media screen and (max-width: 359px) {*/
+/*    .competitions-title h2 {*/
+/*        font-size: 37px;*/
+/*    }*/
+/*}*/
+
 
 
 

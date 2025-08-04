@@ -322,3 +322,313 @@ body {
 .about-main-block-heading span {
     font-family: 'MYRIADPRO-BOLDCOND', sans-serif;
 }
+
+/*!*Adaptive*!*/
+
+/*!*1025-1440*!*/
+/*@media screen and (max-width: 1440px) {*/
+/*    .left-column {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .twoBlock {*/
+/*        margin-top: 0;*/
+/*    }*/
+
+/*    .about-description-block-scan img {*/
+/*        height: 621px;*/
+/*    }*/
+
+/*    .about-main {*/
+/*        margin-top: 10px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 1349px) {*/
+/*    .about-main-block-heading br {*/
+/*        display: none;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 1250px) {*/
+/*    .about-main-block-heading {*/
+/*        order: 1;*/
+/*        max-width: 650px;*/
+/*    }*/
+
+/*    .about-main-block-heading br {*/
+/*        display: block;*/
+/*    }*/
+
+/*    .about-main-block:first-child {*/
+/*        margin-top: -25px;*/
+/*    }*/
+/*}*/
+
+/*!*768-1023*!*/
+/*@media screen and (max-width: 1023px) {*/
+/*    .about-title img {*/
+/*        width: 50px;*/
+/*        height: 40px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 60px;*/
+/*    }*/
+
+/*    .about-main {*/
+/*        margin-top: 10px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 960px) {*/
+/*    .about-container {*/
+/*        padding: 153px 20px 41px;*/
+/*    }*/
+
+/*    .oneBlock {*/
+/*        width: 421px;*/
+/*        height: 202px;*/
+/*    }*/
+
+/*    .about-description-block-scan img {*/
+/*        width: 297px;*/
+/*        height: 414px;*/
+/*    }*/
+
+/*    .twoBlock {*/
+/*        width: 728px;*/
+/*        height: 385px;*/
+/*    }*/
+
+/*    .right-column {*/
+/*        justify-content: flex-start;*/
+/*    }*/
+
+/*    .left-column, .top-section, .about-description {*/
+/*        gap: 10px;*/
+/*    }*/
+
+/*    .top-section {*/
+/*        max-width: 728px;*/
+/*    }*/
+
+/*    .about-description-block-title {*/
+/*        font-size: 45px;*/
+/*    }*/
+
+/*    .about-description-block {*/
+/*        padding: 34px;*/
+/*    }*/
+
+/*    .about-description-block-text, .about-description-block-text1 {*/
+/*        max-width: 381px;*/
+/*    }*/
+
+/*    .about-description-block-text.sv {*/
+/*        margin-left: 18px;*/
+/*    }*/
+/*}*/
+
+/*!*580-767*!*/
+/*@media screen and (max-width: 767px) {*/
+/*    .about-title img {*/
+/*        margin-bottom: 0;*/
+/*        margin-left: 45px;*/
+/*    }*/
+
+/*    .top-section {*/
+/*        display: flex;*/
+/*        flex-direction: column;*/
+/*        align-items: center;*/
+/*    }*/
+
+/*    .about-description-block-scan img {*/
+/*        width: 421px;*/
+/*        height: 585px;*/
+/*    }*/
+
+/*    .twoBlock {*/
+/*        width: 421px;*/
+/*        height: 544px;*/
+/*        justify-content: flex-start;*/
+/*    }*/
+
+/*    .about-description-block-list, .about-description-block-texts {*/
+/*        flex-direction: column;*/
+/*    }*/
+
+/*    .about-description-block-image {*/
+/*        display: none;*/
+/*    }*/
+
+/*    .about-description-block-image2 {*/
+/*        display: block;*/
+/*    }*/
+
+/*    .about-description-block-text.sv {*/
+/*        margin: 8px 0 0 0;*/
+/*    }*/
+
+/*    .about-description-block-image2 img {*/
+/*        width: 80px;*/
+/*        height: 80px;*/
+/*    }*/
+
+/*    .about-description-block-image2 {*/
+/*        margin-left: 30px;*/
+/*    }*/
+
+/*    .about-description-block-action {*/
+/*        width: 100px;*/
+/*        padding: 10px;*/
+/*    }*/
+/*}*/
+
+/*!*480-579*!*/
+/*@media screen and (max-width: 579px) {*/
+/*    .about-marquee {*/
+/*        margin: 20px 0;*/
+/*    }*/
+
+/*    @keyframes scrollText {*/
+/*        0% {*/
+/*            transform: translateX(0%);*/
+/*        }*/
+/*        100% {*/
+/*            transform: translateX(-100%);*/
+/*        }*/
+/*    }*/
+
+/*    .about-main-block:first-child {*/
+/*        margin-top: 0;*/
+/*    }*/
+
+/*    .about-main-block-number {*/
+/*        width: 30px;*/
+/*        height: 30px;*/
+/*        margin-right: 0;*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .about-container {*/
+/*        padding: 145px 16px 40px;*/
+/*        border-radius: 20px;*/
+/*    }*/
+
+/*    .about-title {*/
+/*        margin-bottom: 40px;*/
+/*    }*/
+
+/*    .about-title img {*/
+/*        width: 23px;*/
+/*        height: 18px;*/
+/*        margin-bottom: 5px;*/
+/*        margin-left: 30px;*/
+/*    }*/
+
+/*    .about-description-block-title {*/
+/*        font-size: 30px;*/
+/*        max-width: 240px;*/
+/*    }*/
+
+/*    .about-description-block-text, .about-description-block-text1,*/
+/*    .about-description-block-action {*/
+/*        font-size: 12px;*/
+/*    }*/
+
+/*    .about-description-block {*/
+/*        padding: 20px;*/
+/*    }*/
+
+/*    .about-description-block-scan img {*/
+/*        border-radius: 16px;*/
+/*        width: 343px;*/
+/*    }*/
+
+/*    .about-description-block-image2 img {*/
+/*        width: 60px;*/
+/*        height: 60px;*/
+/*    }*/
+
+/*    .oneBlock {*/
+/*        width: 343px;*/
+/*        height: 150px;*/
+/*        border-radius: 16px;*/
+/*    }*/
+
+/*    .twoBlock {*/
+/*        width: 343px;*/
+/*        height: 405px;*/
+/*        gap: 20px;*/
+/*    }*/
+
+/*    .about-description-block-action {*/
+/*        width: 75px;*/
+/*    }*/
+
+/*    .about-description-block-text p {*/
+/*        margin-bottom: 20px;*/
+/*    }*/
+/*}*/
+
+/*!*375-479*!*/
+/*@media screen and (max-width: 479px) {*/
+/*    .about-marquee {*/
+/*        padding: 10px 0;*/
+/*        align-items: normal;*/
+/*    }*/
+
+/*    .about-marquee p {*/
+/*        font-size: 15px;*/
+/*    }*/
+
+/*    .about-marquee-line svg {*/
+/*        width: 12px;*/
+/*        height: 12px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 435px) {*/
+/*    .about-main-block:first-child {*/
+/*        margin-top: -15px;*/
+/*    }*/
+/*}*/
+
+/*!*320-374*!*/
+/*@media screen and (max-width: 374px) {*/
+/*    .about-main-block-heading {*/
+/*        max-width: 312px;*/
+/*    }*/
+
+/*    .about-main-block-title {*/
+/*        max-width: 200px;*/
+/*    }*/
+
+/*    .about-main-block:first-child {*/
+/*        margin-top: -20px;*/
+/*    }*/
+
+/*    .oneBlock {*/
+/*        width: 300px;*/
+/*    }*/
+
+/*    .twoBlock {*/
+/*        width: 300px;*/
+/*        height: 419px;*/
+/*    }*/
+
+/*    .about-description-block-scan img {*/
+/*        width: 300px;*/
+/*        height: 450px;*/
+/*    }*/
+
+/*    .about-description-block-image2 {*/
+/*        margin-left: 5px;*/
+/*    }*/
+/*}*/
+
+/*@media screen and (max-width: 325px) {*/
+/*    .about-main-block:first-child {*/
+/*        margin-top: -25px;*/
+/*    }*/
+/*}*/
+
