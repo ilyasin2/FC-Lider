@@ -2272,7 +2272,7 @@
             transform: translateX(0%);
         }
         100% {
-            transform: translateX(-100%);
+            transform: translateX(-828px);
         }
     }
 
@@ -3431,6 +3431,15 @@
         align-items: normal;
     }
 
+    @keyframes scrollText {
+        0% {
+            transform: translateX(0%);
+        }
+        100% {
+            transform: translateX(-547px);
+        }
+    }
+
     .marquee p {
         font-size: 15px;
     }
@@ -3442,6 +3451,7 @@
     .marquee-line svg {
         width: 12px;
         height: 12px;
+        margin: 2px 10px;
     }
 
     .about-marquee-line svg {

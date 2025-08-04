@@ -1,71 +1,4 @@
 document.addEventListener('DOMContentLoaded', function () {
-    //
-    // // Бургер и меню
-    // const burger = document.querySelector('.burger');
-    // const menu = document.querySelector('.header-menu');
-    // const headerContainer = document.querySelector('.header-container');
-    // const overlay = document.querySelector('.modal-overlay');
-    //
-    //
-    // if (burger && menu && headerContainer && overlay) {
-    //     // Переключение меню
-    //     function toggleMenu() {
-    //         menu.classList.toggle('open');
-    //         headerContainer.classList.toggle('menu-open');
-    //         overlay.classList.toggle('active');
-    //         burger.classList.toggle('active');
-    //     }
-    //
-    //     // Закрытие при клике на overlay
-    //     overlay.addEventListener('click', () => {
-    //         menu.classList.remove('open');
-    //         headerContainer.classList.remove('menu-open');
-    //         overlay.classList.remove('active');
-    //         burger.classList.remove('active');
-    //         document.querySelector('.success-popup').style.display = 'none';
-    //     });
-    //
-    //     // Закрытие при клике на пункт меню
-    //     document.querySelectorAll('.header-menu a').forEach(item => {
-    //         item.addEventListener('click', () => {
-    //             menu.classList.remove('open');
-    //             headerContainer.classList.remove('menu-open');
-    //             overlay.classList.remove('active');
-    //             burger.classList.remove('active');
-    //             document.querySelector('.success-popup').style.display = 'none';
-    //         });
-    //     });
-    //
-    //
-    //     // Popup
-    //     function showPopup() {
-    //         const popup = document.querySelector('.success-popup');
-    //         popup.style.display = 'flex';
-    //     }
-    //
-    //     // Обработчик закрытия popup
-    //     document.querySelector('.close-btn').addEventListener('click', () => {
-    //         document.querySelector('.success-popup').style.display = 'none';
-    //         modalOverlay.classList.remove('active');
-    //
-    //     });
-    // }
-    // burger.addEventListener('click', (e) => {
-    //     e.stopPropagation();
-    //
-    //     // Всегда закрываем попапы
-    //     const successPopup = document.querySelector('.success-popup');
-    //     if (successPopup) successPopup.style.display = 'none';
-    //
-    //     if (modal && modal.style.display === 'block') {
-    //         modal.style.display = 'none';
-    //     }
-    //
-    //     toggleMenu();
-    // });
-    //
-    //
-
 
     const burger = document.querySelector('.burger');
     const menu = document.querySelector('.header-menu');
@@ -83,6 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 menu.classList.remove('open');
                 headerContainer.classList.remove('menu-open');
                 burger.classList.remove('active');
+
                 // Убираем оверлей только если НЕ открыта модальная форма
                 if (modal.style.display !== 'block') {
                     overlay.classList.remove('active');
@@ -92,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 menu.classList.add('open');
                 headerContainer.classList.add('menu-open');
                 burger.classList.add('active');
-                overlay.classList.add('active'); // ← гарантируем добавление
+                overlay.classList.add('active');
             }
         }
 
@@ -206,7 +140,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelector('.close')?.addEventListener('click', () => {
         modal.style.display = 'none';
         if (!menu.classList.contains('open')) {
-            overlay.classList.remove('active'); // ✅ Убираем только если меню закрыто
+            overlay.classList.remove('active');
         }
     });
 
@@ -218,7 +152,6 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
     });
-
 
 
     //маска телефона
