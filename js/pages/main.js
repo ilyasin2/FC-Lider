@@ -116,6 +116,16 @@ $(document).ready(() => {
 
 
     // Magnific Popup
+        $('.coach-plus').magnificPopup({
+            type: 'image',
+            closeOnContentClick: true,
+            closeBtnInside: true,
+            mainClass: 'mfp-with-zoom'
+        });
+   
+
+
+
     $('.open-magnific').off('click');
 
     // Свой обработчик клика
@@ -136,6 +146,7 @@ $(document).ready(() => {
             'opacity': 1,
             'position': 'relative'
         });
+
 
         $.magnificPopup.open({
             items: {

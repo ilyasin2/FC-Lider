@@ -649,7 +649,6 @@ body {
     box-sizing: border-box;
     margin-bottom: 10px;
     transition: all 0.3s ease;
-    cursor: pointer;
 }
 
 .format-block:hover {
@@ -868,7 +867,6 @@ body {
     flex-direction: column;
     justify-content: space-between;
     margin-right: 20px;
-    cursor: pointer;
 }
 
 .director-biography-block:nth-child(4) {
@@ -945,6 +943,14 @@ body {
     color: #6C6B79;
     max-width: 520px;
     margin: 0 auto;
+}
+
+.coach-plus {
+    cursor: pointer;
+}
+
+.coach-plus:hover {
+    opacity: 0.8;
 }
 
 .coaches-slick {
