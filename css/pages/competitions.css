@@ -254,6 +254,7 @@ body {
     width: 280px;
     height: 300px;
     border-radius: 20px;
+    cursor: zoom-in;
 }
 
 /*!*Adaptive*!*/
