@@ -1818,6 +1818,7 @@
     .schedule-grid {
         overflow-x: auto;
         white-space: nowrap;
+        padding-right: 20px;
     }
 
     .schedule-grid::-webkit-scrollbar {
@@ -3079,6 +3080,10 @@
     .schedule-container {
         padding: 152px 50px 84px;
         border-radius: 20px;
+    }
+
+    .schedule-grid {
+        padding-right: 15px;
     }
 
     .schedule-title img {

@@ -63,6 +63,11 @@ body {
     width: 320px;
     height: 180px;
     cursor: pointer;
+    text-decoration: none;
+}
+
+.our-contacts-block:nth-child(3), .our-contacts-block:nth-child(4) {
+    cursor: auto;
 }
 
 .our-contacts-block a {
@@ -89,6 +94,10 @@ body {
 
 .our-contacts-text svg {
     cursor: pointer;
+}
+
+.our-contacts-text svg:hover {
+   opacity: 0.8;
 }
 
 .our-contacts-text a {

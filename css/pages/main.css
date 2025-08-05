@@ -1321,22 +1321,23 @@ p.coat {
 }
 
 .reviews-info .slick-dots li {
-    margin: 0;
+    margin: 5px 0 0;
     max-width: 1340px;
     width: 100%;
-    height: 1px;
+    height: 20px;
+
 }
 
 .reviews-info .slick-dots li button {
     width: 100%;
-    height: 100%;
+    height: 1px;
     padding: 0;
     background: #B6B5B8;
     border: none;
     border-radius: 0;
     opacity: 0.5;
     transition: all 0.3s ease;
-    margin-top: 20px;
+    margin-top: 10px;
     margin-right: 50px;
 }
 
@@ -1372,18 +1373,18 @@ p.coat {
 
 #magnific, #magnific1, #magnific2, #magnific3, #magnific4, #magnific5 {
     max-width: 800px;
-    display: none !important;
+    display: none;
     justify-content: space-between;
     margin: 0 auto;
     width: 100%;
 }
 
-#magnific a, #magnific1 a, #magnific2 a, #magnific3 a, #magnific4 a, #magnific5 a {
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
+/*#magnific a, #magnific1 a, #magnific2 a, #magnific3 a, #magnific4 a, #magnific5 a {*/
+/*    text-decoration: none;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    justify-content: space-between;*/
+/*}*/
 
 .white-popup {
     display: none;
@@ -1406,10 +1407,6 @@ p.coat {
     right: 15% !important;
     width: 2vw !important;
     height: 2vw !important;
-}
-
-.mfp-close {
-    display: none !important;
 }
 
 .mfp-wrap {
@@ -1628,7 +1625,7 @@ body.mfp-active {
 .accordion-header.ui-accordion-header-active.ui-state-active {
     border-radius: 20px 20px 0 0;
     border: none;
-    margin: 0;
+    margin: 10px 0 0 0;
     padding-bottom: 30px;
 }
 

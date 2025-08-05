@@ -353,7 +353,6 @@ document.addEventListener('DOMContentLoaded', function () {
         scrollToTopBtn.classList.add('show');
     }
 
-    document.querySelector('.marquee').innerHTML += document.querySelector('.marquee').innerHTML;
 
     //плавная прокрутка ссылок
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {

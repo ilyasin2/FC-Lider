@@ -56,6 +56,7 @@ body {
     width: 100%;
     max-height: 550px;
     height: 100%;
+    cursor: zoom-in;
 }
 
 .gallery-grid-image2 img, .gallery-grid-image4 img, .gallery-grid-image6 img,
@@ -65,6 +66,7 @@ body {
     width: 100%;
     max-height: 350px;
     height: 100%;
+    cursor: zoom-in;
 }
 
 .gallery-grid-text {

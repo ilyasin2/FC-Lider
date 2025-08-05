@@ -158,6 +158,7 @@ $(document).ready(() => {
             mainClass: 'mfp-fade',
             closeOnBgClick: true,
             closeBtnInside: false,
+            showCloseBtn: false,
             callbacks: {
                 open: function () {
                     const svgClose = `
@@ -215,14 +216,22 @@ $(document).ready(() => {
 
     });
 
+    document.querySelector('.marquee').innerHTML += document.querySelector('.marquee').innerHTML;
 
     //Инициализация карты
-    const map = L.map('map').setView([55.755826, 37.617300 - 0.03 + 0.001], 12);
+    const map = L.map('map');
 
     // Добавьте слой OpenStreetMap
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors'
+    // L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    //     attribution: '&copy; OpenStreetMap contributors'
+    // }).addTo(map);
+
+    L.tileLayer('https://core-renderer-tiles.maps.yandex.net/tiles?l=map&x={x}&y={y}&z={z}&scale=1&lang=ru_RU', {
+        attribution: '<a http="https://yandex.ru" target="_blank">Yandex</a>'
     }).addTo(map);
+
+    map.options.crs = L.CRS.EPSG3395;
+    map.setView([55.755826, 37.617300 - 0.03 + 0.001], 12)
 
     function updateZoom() {
         const newZoom = window.innerWidth <= 620 ? 11 : 12;
