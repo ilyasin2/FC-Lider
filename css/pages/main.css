@@ -90,7 +90,7 @@ body {
     display: flex;
     align-items: center;
     animation: scrollText 10s infinite linear;
-    width: 100%;
+    width: 100vw;
     margin: 40px 0 30px;
     padding: 20px 0;
 }
@@ -484,7 +484,6 @@ body {
 
 .advantages-block:hover .advantages-block-blue {
     display: flex;
-    cursor: pointer;
 }
 
 .partners {
@@ -798,7 +797,6 @@ body {
 }
 
 .running-container {
-    max-width: 1440px;
     margin: 0 auto;
     background: #0174DE;
 }
@@ -966,11 +964,11 @@ body {
 }
 
 .coaches-slick .slick-prev:before {
-    content: url("/img/pages/main/slickprev.png");
+    content: url("../../img/pages/main/slickprev.png");
 }
 
 .coaches-slick .slick-next:before {
-    content: url("/img/pages/main/slicknext.png");
+    content: url("../../img/pages/main/slicknext.png");
 }
 
 .coaches-slick .slick-prev {
@@ -1281,11 +1279,11 @@ p.coat {
 }
 
 .reviews-info .slick-prev:before {
-    content: url("/img/pages/main/slickprev.png");
+    content: url("../../img/pages/main/slickprev.png");
 }
 
 .reviews-info .slick-next:before {
-    content: url("/img/pages/main/slicknext.png");
+    content: url("../../img/pages/main/slicknext.png");
 }
 
 .reviews-info .slick-prev {

@@ -1,3 +1,19 @@
+@media screen and (min-width: 1441px) {
+    .running .marquee {
+        animation: text 10s infinite linear;
+    }
+
+    @keyframes text {
+        0% {
+            transform: translateX(0%);
+        }
+        100% {
+            transform: translateX(-560px);
+        }
+    }
+
+}
+
 /*1025-1440*/
 @media screen and (max-width: 1440px) {
     .menu.menu-one {
@@ -132,11 +148,11 @@
     }
 
     .format-blocks .slick-prev:before {
-        content: url("/img/pages/main/slickprev.png");
+        content: url("../img/pages/main/slickprev.png");
     }
 
     .format-blocks .slick-next:before {
-        content: url("/img/pages/main/slicknext.png");
+        content: url("../img/pages/main/slicknext.png");
     }
 
     .format-blocks .slick-prev {
@@ -447,14 +463,14 @@
         margin-right: 390px;
     }
 
-    .scroll-to-top {
-        bottom: -20px;
-        right: 30px;
-    }
-
     .scroll-to-top svg {
         height: 50px;
         width: 50px;
+    }
+
+    .scroll-to-top {
+        bottom: 0;
+        right: 20px;
     }
 
     .director-image img {
@@ -843,11 +859,11 @@
     }
 
     .training-box .slick-prev:before {
-        content: url("/img/pages/main/slickprev.png");
+        content: url("../img/pages/main/slickprev.png");
     }
 
     .training-box .slick-next:before {
-        content: url("/img/pages/main/slicknext.png");
+        content: url("../img/pages/main/slicknext.png");
     }
 
     .training-box .slick-prev {
@@ -1932,6 +1948,10 @@
     .not-found-block-text, .not-found-block-action {
         font-size: 12px;
     }
+
+    .scroll-to-top {
+        right: 0;
+    }
 }
 
 @media screen and (max-width: 700px) {
@@ -2880,10 +2900,6 @@
 
     .form-title {
         margin-top: 40px;
-    }
-
-    .scroll-to-top {
-        right: -10px;
     }
 
     .footer-container {
@@ -3841,10 +3857,6 @@
 
     #map {
         height: 300px;
-    }
-
-    .scroll-to-top {
-        right: -20px;
     }
 
     .popup.active {
