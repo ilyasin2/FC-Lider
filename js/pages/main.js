@@ -122,10 +122,10 @@ $(document).ready(() => {
             closeBtnInside: true,
             mainClass: 'mfp-with-zoom'
         });
-   
 
 
 
+    //Magnific Popup отзывы
     $('.open-magnific').off('click');
 
     // Свой обработчик клика
@@ -134,6 +134,7 @@ $(document).ready(() => {
 
         // Получаем ID отзыва
         const reviewId = $(this).attr('href');
+
 
         // Клонируем весь отзыв
         const reviewContent = $(reviewId).html();
@@ -144,7 +145,8 @@ $(document).ready(() => {
         $('.review-popup').show().css({
             'display': 'flex',
             'opacity': 1,
-            'position': 'relative'
+            'position': 'relative',
+            'flex-direction': 'column'
         });
 
 
@@ -153,7 +155,6 @@ $(document).ready(() => {
                 src: '.review-popup',
                 type: 'inline'
             },
-            removalDelay: 300,
             mainClass: 'mfp-fade',
             closeOnBgClick: true,
             closeBtnInside: false,
@@ -173,7 +174,7 @@ $(document).ready(() => {
                     });
                 },
                 close: function () {
-                    // 4. Удаляет кнопку после закрытия
+                    // Удаляет кнопку после закрытия
                     $('.custom-close').remove();
                 }
             }

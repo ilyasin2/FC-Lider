@@ -1372,7 +1372,7 @@ p.coat {
 
 #magnific, #magnific1, #magnific2, #magnific3, #magnific4, #magnific5 {
     max-width: 800px;
-    display: flex !important;
+    display: none !important;
     justify-content: space-between;
     margin: 0 auto;
     width: 100%;
@@ -1398,7 +1398,7 @@ p.coat {
 
 .mfp-bg {
     background: rgba(11, 11, 11, 0.71) !important;
-    z-index: 1042;
+    z-index: 10000;
 }
 
 .custom-close {
@@ -1412,12 +1412,27 @@ p.coat {
     display: none !important;
 }
 
-.mfp-content .review-block-date {
-    display: none;
+.mfp-wrap {
+    overflow: hidden !important;
+    position: fixed !important;
+    z-index: 10000;
 }
 
-.mfp-content .review-block-text p {
-    margin-top: 40px;
+.mfp-ready body {
+    overflow: hidden;
+}
+
+body.mfp-active {
+    overflow: hidden !important;
+}
+
+.mfp-content {
+    vertical-align: middle;
+}
+
+
+.mfp-content .review-block-date {
+    display: none;
 }
 
 .mfp-content p {
@@ -1430,9 +1445,18 @@ p.coat {
     text-decoration: none;
 }
 
+.mfp-content .review-block-text p {
+    margin-top: 40px;
+    height: auto;
+    overflow: visible;
+    mask-image: none;
+}
+
+
 .open-magnific {
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 }
 
 .review-block-list {
@@ -1475,12 +1499,6 @@ p.coat {
     height: 120px;
     overflow: hidden;
     mask-image: linear-gradient(to top, transparent -10%, #000 70% 70%);
-}
-
-.mfp-content .review-block-text p {
-    height: auto;
-    overflow: visible;
-    mask-image: none;
 }
 
 .review::after {

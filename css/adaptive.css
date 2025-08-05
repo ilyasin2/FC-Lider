@@ -2777,6 +2777,14 @@
         left: calc(100% - 130px);
     }
 
+    .review {
+        border-radius: 16px;
+    }
+
+    .review-block-list {
+        margin-bottom: 20px;
+    }
+
     .review, .reviews-info .slick-slide {
         max-width: 450px;
         height: 260px;
@@ -2796,8 +2804,13 @@
         max-width: 600px;
     }
 
+    .review-block-text p {
+        mask-image: linear-gradient(to top, transparent 15%, #000 70% 70%);
+    }
+
     .white-popup {
         border-radius: 10px;
+        padding: 20px;
     }
 
     .custom-close svg {
