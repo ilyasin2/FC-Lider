@@ -1,12 +1,4 @@
 $(document).ready(() => {
-    $('.competitions-magnific').magnificPopup({
-        type: 'image',
-        closeOnContentClick: true,
-        gallery: {
-            enabled: true
-        }
-    });
-
     // Удаляем лишние пробелы
     const titleElement = document.querySelector('.competitions-description-title');
     if (!titleElement) return;
@@ -18,5 +10,10 @@ $(document).ready(() => {
             return nbspCount <= 10 ? '' : '&nbsp;';
         });
     }
+
+    $('.competitions-magnific').magnificPopup({
+        type: 'image',
+        closeOnContentClick: true,
+    });
 
 });

@@ -116,13 +116,12 @@ $(document).ready(() => {
 
 
     // Magnific Popup
-        $('.coach-plus').magnificPopup({
-            type: 'image',
-            closeOnContentClick: true,
-            closeBtnInside: true,
-            mainClass: 'mfp-with-zoom'
-        });
-
+    $('.coach-plus').magnificPopup({
+        type: 'image',
+        closeOnContentClick: true,
+        closeBtnInside: true,
+        mainClass: 'mfp-with-zoom'
+    });
 
 
     //Magnific Popup отзывы
@@ -221,7 +220,7 @@ $(document).ready(() => {
     //Инициализация карты
     const map = L.map('map');
 
-    // Добавьте слой OpenStreetMap
+    // OpenStreetMap
     // L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     //     attribution: '&copy; OpenStreetMap contributors'
     // }).addTo(map);

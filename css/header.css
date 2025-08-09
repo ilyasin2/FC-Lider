@@ -50,19 +50,3 @@
 .header-action a svg ellipse, .header-action a svg path {
     cursor: pointer;
 }
-
-/*!*Adaptive*!*/
-
-/*!*580-767*!*/
-/*@media screen and (max-width: 767px) {*/
-/*    .header-container {*/
-/*        padding: 10px 20px 0;*/
-/*    }*/
-/*}*/
-
-/*!*480-579*!*/
-/*@media screen and (max-width: 579px) {*/
-/*    .header-container {*/
-/*        padding: 20px 16px 0;*/
-/*    }*/
-/*}*/

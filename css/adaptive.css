@@ -8,7 +8,7 @@
             transform: translateX(0%);
         }
         100% {
-            transform: translateX(-560px);
+            transform: translateX(-830px);
         }
     }
 
@@ -376,6 +376,10 @@
         position: absolute;
         width: 369px;
         height: 216px;
+    }
+
+    .our-contacts-link {
+
     }
 
     .our-contacts-block:nth-child(1) {
@@ -2814,6 +2818,10 @@
         padding: 20px;
     }
 
+    .popup {
+        border-radius: 20px;
+    }
+
     .custom-close svg {
         width: 30px;
         height: 30px;
@@ -3229,11 +3237,11 @@
         text-align: left;
     }
 
-    .camp-magnific, .gallery-magnific {
+    .camp-magnific, .gallery-magnific, .competitions-magnific, .coach-plus {
         pointer-events: none;
     }
 
-    .camp-magnific img, .gallery-magnific img {
+    .camp-magnific img, .gallery-magnific img, .competitions-magnific img, .coach-plus img {
         cursor: default;
     }
 
