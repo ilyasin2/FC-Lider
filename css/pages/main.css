@@ -1404,7 +1404,6 @@ p.coat {
 
 .mfp-wrap {
     overflow: hidden !important;
-    position: fixed !important;
     z-index: 10000;
 }
 
